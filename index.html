@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chengdu & Wawu Mountain · Your winter route</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.css"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chengdu & Xiling Snow Mountain · Your winter route</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.css"><style>
 :root{--ink:#23392f;--muted:#69756d;--paper:#f7f5ee;--line:#dddeda;--green:#2b674e;--gold:#ba693a}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 system-ui,sans-serif}header{padding:23px 30px 15px;border-bottom:1px solid var(--line);background:#fffdf7}h1{font-family:Georgia,serif;font-weight:normal;font-size:31px;line-height:1.1;margin:4px 0 10px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}.top{display:flex;align-items:center;justify-content:space-between;gap:20px}.summary{color:var(--muted);font-size:13px}.badge{background:#e8eee5;border-radius:20px;padding:6px 12px;white-space:nowrap}button,select,input{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:white;color:var(--ink);border-radius:7px;padding:8px 11px}button:hover{border-color:var(--green)}button.active{background:var(--green);color:white;border-color:var(--green)}nav{display:flex;gap:7px;overflow:auto;padding:12px 30px;background:#fffdf7}nav button{white-space:nowrap;font-size:12px}.tools{display:flex;gap:8px;align-items:center;padding:10px 30px;border-bottom:1px solid var(--line);flex-wrap:wrap}.tools input{width:210px}.tools input,.tools select{background:white;border:1px solid var(--line);padding:8px;border-radius:6px}.tools small{margin-left:auto;color:var(--muted)}main{display:grid;grid-template-columns:390px 1fr;height:calc(100vh - 245px);min-height:500px}aside{overflow:auto;padding:22px 22px 40px;border-right:1px solid var(--line)}h2{font:normal 24px Georgia;margin:0 0 5px}h3{font-size:15px;margin:0 0 3px}.intro{color:var(--muted);font-size:13px;margin-bottom:18px}.stop{position:relative;border-left:2px solid #ccdbcf;padding:0 0 20px 20px;margin-left:13px}.stop:before{content:attr(data-n);position:absolute;left:-14px;top:0;width:25px;height:25px;background:var(--green);color:white;border-radius:50%;text-align:center;font-size:12px;line-height:25px}.time{font-size:11px;letter-spacing:.7px;color:var(--gold);font-weight:750;margin-bottom:6px}.card{background:#fffefb;border:1px solid var(--line);padding:12px;border-radius:10px;cursor:pointer}.card:hover,.card.selected{border-color:var(--green);box-shadow:0 2px 10px #263e3010}.zh{font-size:14px}.pinyin{font-size:12px;color:var(--muted)}.what{font-size:13px;margin:9px 0 0}.leg{font-size:12px;color:var(--muted);margin:8px 0 0;padding:8px;background:#eaf0e8;border-radius:5px}.optional{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.optional button{font-size:12px}.mapwrap{position:relative;min-width:0;background:#e8ece3}#map{height:100%;width:100%;z-index:0}.mapnote{position:absolute;top:12px;left:55px;right:15px;z-index:500;pointer-events:none;font-size:11px;color:#37493e}.mapnote span{display:inline-block;background:#fffefaee;padding:6px 9px;border-radius:6px;box-shadow:0 2px 10px #0001}.detail{position:absolute;bottom:16px;right:16px;z-index:600;background:#fffefbf5;border:1px solid #d7ddd4;border-radius:13px;width:355px;max-height:75%;overflow:auto;box-shadow:0 10px 35px #20332624;padding:19px}.detail.hidden{display:none}.close{float:right;padding:1px 8px;border:0;background:transparent;font-size:22px}.tag{display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:var(--green);background:#edf1e8;border-radius:4px;padding:3px 6px;margin-bottom:8px}.detail h2{font-size:23px;margin:0 25px 7px 0}.detail p{margin:10px 0;font-size:13px}.detail dl{display:grid;grid-template-columns:70px 1fr;gap:8px;font-size:12px;border-top:1px solid var(--line);padding-top:12px}.detail dt{color:var(--muted)}.detail dd{margin:0}.link{color:var(--green);font-weight:650;text-decoration:none}.actions{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:12px}.actions a{font-size:12px;padding:7px;border:1px solid var(--line);border-radius:5px}.pin{border-radius:50%;background:var(--green);border:2px solid white;color:white;width:29px;height:29px;line-height:25px;text-align:center;box-shadow:0 2px 5px #0004;font-size:12px;font-weight:bold}.pin.optionalpin{background:#b27648}.pin.approx{border-style:dashed}.pin.hotel{background:#4b627c}.pin.transit{background:#666}.allcard{margin:0 0 10px}.footer{padding:9px 30px;color:var(--muted);font-size:11px;background:#fffdf7;border-top:1px solid var(--line)}dialog{border:1px solid var(--line);border-radius:14px;max-width:740px;width:92%;max-height:85vh;padding:25px;color:var(--ink);background:var(--paper)}dialog::backdrop{background:#132d2580}dialog li{margin:14px 0}.warning{padding:12px;background:#f4eadc;border-radius:7px;font-size:12px}.count{font-size:11px;color:var(--muted);margin:12px 0}.listheading{margin:24px 0 7px}.mapfallback{position:absolute;left:30px;top:80px;max-width:400px;padding:20px;background:white;border-radius:10px;z-index:3}.routekey{color:var(--gold)}@media(max-width:850px){header{padding:17px}h1{font-size:25px}.top{display:block}.badge{display:inline-block;margin-top:8px}nav,.tools{padding:10px 17px}main{grid-template-columns:330px 1fr}.detail{width:300px;right:8px;bottom:8px}}@media(max-width:650px){main{display:flex;flex-direction:column-reverse;height:auto;min-height:0}.mapwrap{height:440px}aside{height:550px;border-right:0}.detail{max-height:360px;width:calc(100% - 28px);right:14px}.tools small{margin:0}.summary{font-size:12px}.footer{padding:10px 17px}.mapnote{left:50px}.tools input{width:160px}}
 .map-status{position:absolute;left:12px;bottom:30px;z-index:550;background:#fffefa;padding:8px 12px;max-width:300px;border:1px solid #d7ddd4;border-radius:7px;font-size:12px}.map-status[hidden]{display:none}
 /* Mobile travel companion layout */
@@ -71,7 +71,7 @@
  .leaflet-bottom{bottom:34%}
 }
 @media(min-width:651px){#mobile-filters{display:none}}
-</style></head><body><header><div class="eyebrow">A winter journey · 2 travellers</div><div class="top"><div><h1>Chengdu & Wawu Mountain</h1><div class="summary">24 December 2026 – 1 January 2027 · Cafés, old streets, art & alpine lakes</div></div><div class="badge">33 map pins · 9 days</div></div></header><nav id="days" aria-label="Select day"></nav><div class="tools"><button id="mobile-filters" type="button" aria-expanded="false" aria-controls="search">☷ Filters & actions</button><button id="all">All places</button><input id="search" placeholder="Search name / Chinese…" aria-label="Search places"><select id="category" aria-label="Category"><option value="">Every category</option></select><button id="fit">Fit route</button><button id="info">Bookings & travel notes</button><small>China local time · Suggested times, not reservations</small></div><button id="mobile-toggle" class="mobile-view-toggle" type="button" aria-controls="timeline" aria-pressed="false">View itinerary</button><main><aside id="timeline"></aside><section class="mapwrap"><div id="map" aria-label="Interactive trip map"></div><div class="mapnote"><span><b class="routekey">– –</b> Lines show visit order, not roads or rail tracks. Dashed-border pins are approximate.</span></div><div id="map-status" class="map-status" role="status">Loading street map…</div><article class="detail hidden" id="detail"></article></section></main><div class="footer">Prepared from your screenshots and linked references · Shop hours/prices need reconfirmation · Map tiles require internet · Return flight still needed</div><dialog id="notes"><button class="close" onclick="document.getElementById('notes').close()" aria-label="Close">×</button><h2>Before you travel</h2><p class="warning">Coach, cable-car and show times here are planning windows. Nothing new has been booked. Approximate pins indicate neighbourhoods, not confirmed entrances; use the Chinese address for last-mile navigation.</p><ul><li><b>Arrival:</b> Dec 24, 3U3904, SGN Terminal 2 at 09:00 → TFU Terminal 1 at 13:35. Vietnam and China use different local times.</li><li><b>Stays:</b> Dec 24–27 Huaguoshan; Dec 27 Yanu Lake (one night, not booked); Dec 28 Chengdu (one night still needed); Dec 29–Jan 1 Moon Crescent. Check the Moon Crescent checkout time: the booking summary’s “12:00 AM” is ambiguous.</li><li><b>Wawu coach:</b> Book separate one-way trips for Dec 27 and Dec 28. Confirm times and ask the lakeside lodging about pickup, drop-off and luggage.</li><li><b>Mountain day:</b> Confirm winter entry, cable cars and open trails on the official 瓦屋山景区 WeChat account. Wear warm layers and shoes with grip.</li><li><b>Transit area:</b> Wawu Mountain and Yanu Lake are in Hongya, Meishan, within the published Sichuan area for 240-hour visa-free transit. The route does not enter Aba.</li><li><b>Transport estimates:</b> All city travel ranges are planning allowances, not live routing. Check Amap before leaving; station exits, traffic and winter conditions can change them.</li><li><b>Optional places:</b> Qiaoyiqiao and Donglin require a substantial detour. Use them as replacements for a half-day. Xuhucha, MONDOLI, Daqi and Baijiaban are alternatives, not compulsory extra stops.</li><li><b>Jan 1:</b> Departure time and airport are unknown. The airport route shown applies only if you depart from TFU. CTU is a different airport.</li></ul><h2>Sources & confidence</h2><div id="sources"></div><p class="count">No passenger names, ticket numbers or hotel confirmation numbers are included.</p></dialog><script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script><script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.1/leaflet-maplibre-gl.js"></script><script>
+</style></head><body><header><div class="eyebrow">A winter journey · 2 travellers</div><div class="top"><div><h1>Chengdu & Xiling Snow Mountain</h1><div class="summary">24 December 2026 – 1 January 2027 · Cafés, old streets, art & snow mountains</div></div><div class="badge">33 map pins · 9 days</div></div></header><nav id="days" aria-label="Select day"></nav><div class="tools"><button id="mobile-filters" type="button" aria-expanded="false" aria-controls="search">☷ Filters & actions</button><button id="all">All places</button><input id="search" placeholder="Search name / Chinese…" aria-label="Search places"><select id="category" aria-label="Category"><option value="">Every category</option></select><button id="fit">Fit route</button><button id="info">Bookings & travel notes</button><small>China local time · Suggested times, not reservations</small></div><button id="mobile-toggle" class="mobile-view-toggle" type="button" aria-controls="timeline" aria-pressed="false">View itinerary</button><main><aside id="timeline"></aside><section class="mapwrap"><div id="map" aria-label="Interactive trip map"></div><div class="mapnote"><span><b class="routekey">– –</b> Lines show visit order, not roads or rail tracks. Dashed-border pins are approximate.</span></div><div id="map-status" class="map-status" role="status">Loading street map…</div><article class="detail hidden" id="detail"></article></section></main><div class="footer">Prepared from your screenshots and linked references · Shop hours/prices need reconfirmation · Map tiles require internet · Return flight still needed</div><dialog id="notes"><button class="close" onclick="document.getElementById('notes').close()" aria-label="Close">×</button><h2>Before you travel</h2><p class="warning">Coach, cable-car and show times here are planning windows. Nothing new has been booked. Approximate pins indicate neighbourhoods, not confirmed entrances; use the Chinese address for last-mile navigation.</p><ul><li><b>Arrival:</b> Dec 24, 3U3904, SGN Terminal 2 at 09:00 → TFU Terminal 1 at 13:35. Vietnam and China use different local times.</li><li><b>Stays:</b> Dec 24–27 Huaguoshan; Dec 27 Xiling, Yingxue area (one night, not booked); Dec 28 Chengdu (one night still needed); Dec 29–Jan 1 Moon Crescent. Check the Moon Crescent checkout time: the booking summary’s “12:00 AM” is ambiguous.</li><li><b>Xiling coach:</b> Check Dec 27 outbound and Dec 28 return separately. Do not use a same-day round-trip product for an overnight stay.</li><li><b>Mountain day:</b> Confirm ski and trail operations, luggage transfer and next-day downhill ticket validity with 西岭雪山景区. Use the rear ski-area entrance (后山), not Dafeishui. Wear warm layers and shoes with grip.</li><li><b>Transit area:</b> Xiling Snow Mountain is in Dayi County, Chengdu, within the published Sichuan area for 240-hour visa-free transit. Individual entry remains subject to border approval.</li><li><b>Transport estimates:</b> All city travel ranges are planning allowances, not live routing. Check Amap before leaving; station exits, traffic and winter conditions can change them.</li><li><b>Optional places:</b> Qiaoyiqiao and Donglin require a substantial detour. Use them as replacements for a half-day. Xuhucha, MONDOLI, Daqi and Baijiaban are alternatives, not compulsory extra stops.</li><li><b>Jan 1:</b> Departure time and airport are unknown. The airport route shown applies only if you depart from TFU. CTU is a different airport.</li></ul><h2>Sources & confidence</h2><div id="sources"></div><p class="count">No passenger names, ticket numbers or hotel confirmation numbers are included.</p></dialog><script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script><script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.1/leaflet-maplibre-gl.js"></script><script>
 const DATA={
   "places": [
     {
@@ -551,55 +551,55 @@ const DATA={
       "cost": "Check 12306 when tickets release",
       "duration": "Arrive 60 min before departure",
       "transport": "Metro 2 links Tianfu Square 天府广场 directly to Chengdu East 成都东客站; follow railway departure signage.",
-      "note": "Use the ticketed station and allow time for security. The Wawu trip uses a coach, not this station.",
+      "note": "Use the ticketed station and allow time for security. The Xiling trip uses a coach, not this station.",
       "precise": false
     },
     {
-      "id": "wawu-gate",
-      "en": "Wawu Mountain • Jinhua Bridge Visitor Centre",
-      "zh": "瓦屋山景区 金花桥游客中心",
-      "py": "Wǎwū Shān · Jīnhuáqiáo",
+      "id": "xiling-gate",
+      "en": "Xiling Snow Mountain • Rear entrance",
+      "zh": "西岭雪山滑雪场游客中心（后山）",
+      "py": "Xīlǐng Xuěshān · Hòushān",
       "cat": "Transport",
-      "lat": 29.678,
-      "lon": 102.993,
-      "address": "眉山市洪雅县瓦屋山镇金花桥",
-      "hours": "Check dated winter entry and cable-car hours",
-      "cost": "Entry and cable cars are ticketed separately or in a package",
-      "duration": "Allow time for ticket checks and queues",
-      "transport": "Direct coach from Chengdu; check the dated pickup and return point. Arrange a separate lakeside transfer with the lodging.",
-      "note": "Approximate entrance area. Follow the operating transfer to Gufoping and then the upper cable car.",
+      "lat": 30.704,
+      "lon": 103.231,
+      "address": "成都市大邑县西岭镇云华村2组90号",
+      "hours": "Verify winter entry and lift hours before travel",
+      "cost": "Check dated admission and cable-car products",
+      "duration": "Allow time for ticket checks, queues and baggage",
+      "transport": "Direct coach from Chengdu to the scenic-area parking lot. Use the rear ski-area entrance, not Dafeishui (大飞水).",
+      "note": "Approximate visitor-centre pin. Take the Yuanyangchi (鸳鸯池) cable car, then the resort shuttle to Yingxue Square.",
       "precise": false
     },
     {
-      "id": "yanu-lake",
-      "en": "Yanu Lake • Lakeside overnight",
-      "zh": "雅女湖",
-      "py": "Yǎnǚ Hú",
+      "id": "xiling-yingxue",
+      "en": "Yingxue Square • Snow play & overnight",
+      "zh": "映雪广场／映雪酒店",
+      "py": "Yìngxuě Guǎngchǎng",
       "cat": "Nature",
-      "lat": 29.679,
-      "lon": 103.008,
-      "address": "眉山市洪雅县瓦屋山镇雅女湖",
-      "hours": "Lakeside visit in daylight",
-      "cost": "Lodging and local transfer not booked",
+      "lat": 30.701,
+      "lon": 103.186,
+      "address": "成都市大邑县西岭雪山后山映雪广场",
+      "hours": "Check dated activity and ski operations",
+      "cost": "Yingxue Hotel or Scandinavian Resort not booked",
       "duration": "Afternoon and one night",
-      "transport": "Ask the lodging to arrange pickup and morning drop-off at the Jinhua Bridge visitor centre. Confirm luggage storage and collection.",
-      "note": "Approximate lakeside area pin, not a hotel. One night: Dec 27 only.",
+      "transport": "From the upper Yuanyangchi station, take the resort shuttle to Yingxue Square.",
+      "note": "Yingxue Hotel is the suggested stay for Dec 27. The resort advertises free entrance-to-hotel transfer for up to two bags per room at selected hotels; confirm hours, return service and next-day downhill ticket validity.",
       "precise": false
     },
     {
-      "id": "wawu-summit",
-      "en": "Wawu Mountain • Snow and summit plateau",
-      "zh": "瓦屋山山顶 鸳鸯池",
-      "py": "Wǎwū Shān · Yuānyāng Chí",
+      "id": "xiling-riyueping",
+      "en": "Riyueping • Summit panorama",
+      "zh": "日月坪／阴阳界",
+      "py": "Rìyuèpíng",
       "cat": "Nature",
-      "lat": 29.642,
-      "lon": 102.942,
-      "address": "眉山市洪雅县瓦屋山景区高山区",
-      "hours": "Verify weather, cable cars and open trails for Dec 28",
-      "cost": "Check the dated admission and cable-car package",
-      "duration": "Target 3–4 hours on the mountain if queues allow",
-      "transport": "Enter at Jinhua Bridge and use the operating lower connection plus the Gufoping cable car. Start descending around 14:30–15:00 if taking a late coach.",
-      "note": "Snow forest and Mandarin Duck Pond first; Lanxi Waterfall only if the trail is open and there is time. Ski operations are not confirmed.",
+      "lat": 30.6953,
+      "lon": 103.16268,
+      "address": "成都市大邑县西岭雪山日月坪",
+      "hours": "Aim for the first scenic lift; confirm hours and visibility",
+      "cost": "Separate scenic lift or eligible package",
+      "duration": "Morning, weather permitting",
+      "transport": "Take the Riyueping scenic cable car from the Yingxue area. Return via the same route, then shuttle and Yuanyangchi lift to the gate.",
+      "note": "About 3,250 m. Walk towards Yinyangjie only if the trail is open and footing is safe. Ski operation is not assumed.",
       "precise": false
     }
   ],
@@ -714,64 +714,64 @@ const DATA={
     },
     {
       "id": "27",
-      "label": "27 Dec · Yanu Lake",
-      "subtitle": "Chengdu → Wawu foothills → one night by the lake",
+      "label": "27 Dec · Xiling snow play",
+      "subtitle": "Chengdu → Xiling rear entrance → Yingxue Square → one night on the mountain",
       "stops": [
         {
           "time": "Early morning",
           "id": "h1",
-          "what": "Check out and take luggage. Arrange early checkout before booking the coach.",
+          "what": "Check out early. Confirm the checkout process and carry a small overnight bag if practical.",
           "leg": ""
         },
         {
-          "time": "07:00–07:20 (target)",
-          "id": "wawu-gate",
-          "what": "Take a direct coach from Chengdu. Current reference pickups: near Xinnanmen at 07:00 or Taipingyuan Metro Exit A at 07:20; verify your exact service.",
-          "leg": "Allow roughly 3½ hours. Aim to arrive around 10:30–11:00."
+          "time": "07:00 (target)",
+          "id": "xiling-gate",
+          "what": "Take a direct coach from Xinnanmen. The listing also shows a 07:30 pickup near Chunxi Road; confirm exact-date seats and pickup.",
+          "leg": "Allow about 2½ hours on the road, plus winter traffic and the lift queue."
         },
         {
           "time": "Late morning & afternoon",
-          "id": "yanu-lake",
-          "what": "Leave bags at your lakeside lodging, then have lunch, walk by the lake and take photos.",
-          "leg": "Arrange pickup from Jinhua Bridge. No hotel or transfer is booked."
+          "id": "xiling-yingxue",
+          "what": "Take the first cable car and resort shuttle to Yingxue Square. Have lunch and enjoy snow play; ski only if runs are confirmed open.",
+          "leg": ""
         },
         {
           "time": "Evening",
-          "id": "yanu-lake",
-          "what": "Stay one night. Arrange tomorrow’s early drop-off and a luggage plan.",
-          "leg": ""
+          "id": "xiling-yingxue",
+          "what": "Stay one night at Yingxue Hotel or another hotel in the same area. No room is booked.",
+          "leg": "Ask about luggage transfer and whether the lower cable-car return remains valid after an overnight stay."
         }
       ],
       "optional": []
     },
     {
       "id": "28",
-      "label": "28 Dec · Wawu snow",
-      "subtitle": "Early cable cars → summit snow → back to Chengdu",
+      "label": "28 Dec · Riyueping & return",
+      "subtitle": "Early scenic cable car → mountain panorama → back to Chengdu",
       "stops": [
         {
-          "time": "Around 08:00",
-          "id": "wawu-gate",
-          "what": "Check out and reach the visitor centre early. Verify opening, transfers and queues for your date.",
-          "leg": "Arrange luggage storage near the gate or coordinate collection with the lodging."
+          "time": "First scenic lift (target)",
+          "id": "xiling-riyueping",
+          "what": "Head up to Riyueping if visibility and operations are good. Add the Yinyangjie trail only if open and safe.",
+          "leg": "If cloud or wind closes the upper option, stay around Yingxue Square for snow play."
         },
         {
-          "time": "Morning to early afternoon",
-          "id": "wawu-summit",
-          "what": "Prioritize the snowy forest and Mandarin Duck Pond. Add Lanxi Waterfall only if open and time allows. Skiing is not part of the fixed plan.",
-          "leg": "Take the operating Jinhua Bridge connection to Gufoping, then the upper cable car."
-        },
-        {
-          "time": "14:30–15:00 (target)",
-          "id": "wawu-gate",
-          "what": "Start descending with a queue buffer. Collect luggage before the coach.",
+          "time": "Midday",
+          "id": "xiling-yingxue",
+          "what": "Have lunch and collect bags after checking out. Confirm where to collect any transferred luggage.",
           "leg": ""
         },
         {
-          "time": "17:00–17:30 (target)",
-          "id": "wawu-gate",
-          "what": "Take a separately booked one-way coach back to Chengdu. Confirm the departure and allow for winter traffic.",
-          "leg": "Expected Chengdu arrival around 20:30–21:00 if the coach runs as planned; book a separate Chengdu room for Dec 28."
+          "time": "Around 14:30 (target)",
+          "id": "xiling-gate",
+          "what": "Start the descent from Yingxue early enough for shuttle, lift queues and bag collection before the coach.",
+          "leg": ""
+        },
+        {
+          "time": "17:00 (target)",
+          "id": "xiling-gate",
+          "what": "Take a separately booked one-way coach to Chengdu. Check the dated return before relying on it.",
+          "leg": "A Chengdu room for the night of Dec 28 is still needed."
         }
       ],
       "optional": []
@@ -928,25 +928,35 @@ const DATA={
       "https://you.ctrip.com/sight/chengdu104/145174004.html"
     ],
     [
-      "Wawu Mountain coach",
-      "Reference outbound pickup options. Verify Dec 27 and Dec 28 one-way schedules separately.",
-      "https://huodong.ctrip.com/ottd-activity/dest/t102100879.html"
+      "Xiling Snow Mountain coach",
+      "Reference: 07:00 Xinnanmen or 07:30 near Chunxi Road; return 17:00. Confirm Dec 27/28 separately as one-way trips.",
+      "https://huodong.ctrip.com/ottd-activity/dest/t103488707.html"
     ],
     [
-      "Wawu Mountain visitor information",
-      "Entry and cable-car references; check dated winter operations.",
-      "https://you.ctrip.com/sight/hongya3096/49102.html"
+      "Xiling official resort FAQ",
+      "Lift sequence, winter operations and luggage transfer. Verify dated hours and downhill ticket validity.",
+      "https://xiling.cn/website/survey/dynamic/detail?id=1888"
     ],
     [
-      "Chinese embassy: 240-hour visa-free transit",
-      "Sichuan travel areas include Chengdu and Meishan. Aba is not included.",
-      "https://ca.china-embassy.gov.cn/lsyw/lszj/mqzc00/gjmq00/202501/t20250110_11530399.htm"
+      "Xiling official accommodation",
+      "Yingxue and Scandinavian Resort are above the first lift; rates and rooms not confirmed.",
+      "https://xiling.cn/website/survey/stay"
+    ],
+    [
+      "China National Immigration Administration",
+      "Ordinary Vietnamese passports are eligible in principle; onward itinerary requirements and border approval apply.",
+      "https://en.nia.gov.cn/n147418/n147468/c217849/content.html"
+    ],
+    [
+      "China 240-hour visa-free transit: permitted areas",
+      "Chengdu is listed; Xiling is in Dayi County, Chengdu.",
+      "https://en.hainan.gov.cn/englishsite/Visa/202506/f24eef61de5945e799e89ec21e280788.shtml?ddtab=true"
     ]
   ]
 };
 const byId=Object.fromEntries(DATA.places.map(p=>[p.id,p]));let day='24',showAll=false,map=null,markers={},layer=null,selected=null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const amap=p=>'https://uri.amap.com/search?keyword='+encodeURIComponent(p.zh+' '+p.address)+'&city='+encodeURIComponent(['wawu-gate','wawu-summit','yanu-lake'].includes(p.id)?'眉山':'成都')+'&view=map&src=travelplan';
+const amap=p=>'https://uri.amap.com/search?keyword='+encodeURIComponent(p.zh+' '+p.address)+'&city='+encodeURIComponent('成都')+'&view=map&src=travelplan';
 if(window.L){map=L.map('map',{scrollWheelZoom:true}).setView([30.66,104.06],12);const status=document.getElementById('map-status');
 map.attributionControl.addAttribution('<a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors');
 try {
