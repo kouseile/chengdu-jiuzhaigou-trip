@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chengdu & Xiling Snow Mountain · Your winter route</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.css"><style>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chengdu · Xiling · Bangkok · Your winter route</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.css"><style>
 :root{--ink:#23392f;--muted:#69756d;--paper:#f7f5ee;--line:#dddeda;--green:#2b674e;--gold:#ba693a}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 system-ui,sans-serif}header{padding:23px 30px 15px;border-bottom:1px solid var(--line);background:#fffdf7}h1{font-family:Georgia,serif;font-weight:normal;font-size:31px;line-height:1.1;margin:4px 0 10px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}.top{display:flex;align-items:center;justify-content:space-between;gap:20px}.summary{color:var(--muted);font-size:13px}.badge{background:#e8eee5;border-radius:20px;padding:6px 12px;white-space:nowrap}button,select,input{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:white;color:var(--ink);border-radius:7px;padding:8px 11px}button:hover{border-color:var(--green)}button.active{background:var(--green);color:white;border-color:var(--green)}nav{display:flex;gap:7px;overflow:auto;padding:12px 30px;background:#fffdf7}nav button{white-space:nowrap;font-size:12px}.tools{display:flex;gap:8px;align-items:center;padding:10px 30px;border-bottom:1px solid var(--line);flex-wrap:wrap}.tools input{width:210px}.tools input,.tools select{background:white;border:1px solid var(--line);padding:8px;border-radius:6px}.tools small{margin-left:auto;color:var(--muted)}main{display:grid;grid-template-columns:390px 1fr;height:calc(100vh - 245px);min-height:500px}aside{overflow:auto;padding:22px 22px 40px;border-right:1px solid var(--line)}h2{font:normal 24px Georgia;margin:0 0 5px}h3{font-size:15px;margin:0 0 3px}.intro{color:var(--muted);font-size:13px;margin-bottom:18px}.stop{position:relative;border-left:2px solid #ccdbcf;padding:0 0 20px 20px;margin-left:13px}.stop:before{content:attr(data-n);position:absolute;left:-14px;top:0;width:25px;height:25px;background:var(--green);color:white;border-radius:50%;text-align:center;font-size:12px;line-height:25px}.time{font-size:11px;letter-spacing:.7px;color:var(--gold);font-weight:750;margin-bottom:6px}.card{background:#fffefb;border:1px solid var(--line);padding:12px;border-radius:10px;cursor:pointer}.card:hover,.card.selected{border-color:var(--green);box-shadow:0 2px 10px #263e3010}.zh{font-size:14px}.pinyin{font-size:12px;color:var(--muted)}.what{font-size:13px;margin:9px 0 0}.leg{font-size:12px;color:var(--muted);margin:8px 0 0;padding:8px;background:#eaf0e8;border-radius:5px}.optional{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.optional button{font-size:12px}.mapwrap{position:relative;min-width:0;background:#e8ece3}#map{height:100%;width:100%;z-index:0}.mapnote{position:absolute;top:12px;left:55px;right:15px;z-index:500;pointer-events:none;font-size:11px;color:#37493e}.mapnote span{display:inline-block;background:#fffefaee;padding:6px 9px;border-radius:6px;box-shadow:0 2px 10px #0001}.detail{position:absolute;bottom:16px;right:16px;z-index:600;background:#fffefbf5;border:1px solid #d7ddd4;border-radius:13px;width:355px;max-height:75%;overflow:auto;box-shadow:0 10px 35px #20332624;padding:19px}.detail.hidden{display:none}.close{float:right;padding:1px 8px;border:0;background:transparent;font-size:22px}.tag{display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:var(--green);background:#edf1e8;border-radius:4px;padding:3px 6px;margin-bottom:8px}.detail h2{font-size:23px;margin:0 25px 7px 0}.detail p{margin:10px 0;font-size:13px}.detail dl{display:grid;grid-template-columns:70px 1fr;gap:8px;font-size:12px;border-top:1px solid var(--line);padding-top:12px}.detail dt{color:var(--muted)}.detail dd{margin:0}.link{color:var(--green);font-weight:650;text-decoration:none}.actions{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:12px}.actions a{font-size:12px;padding:7px;border:1px solid var(--line);border-radius:5px}.pin{border-radius:50%;background:var(--green);border:2px solid white;color:white;width:29px;height:29px;line-height:25px;text-align:center;box-shadow:0 2px 5px #0004;font-size:12px;font-weight:bold}.pin.optionalpin{background:#b27648}.pin.approx{border-style:dashed}.pin.hotel{background:#4b627c}.pin.transit{background:#666}.allcard{margin:0 0 10px}.footer{padding:9px 30px;color:var(--muted);font-size:11px;background:#fffdf7;border-top:1px solid var(--line)}dialog{border:1px solid var(--line);border-radius:14px;max-width:740px;width:92%;max-height:85vh;padding:25px;color:var(--ink);background:var(--paper)}dialog::backdrop{background:#132d2580}dialog li{margin:14px 0}.warning{padding:12px;background:#f4eadc;border-radius:7px;font-size:12px}.count{font-size:11px;color:var(--muted);margin:12px 0}.listheading{margin:24px 0 7px}.mapfallback{position:absolute;left:30px;top:80px;max-width:400px;padding:20px;background:white;border-radius:10px;z-index:3}.routekey{color:var(--gold)}@media(max-width:850px){header{padding:17px}h1{font-size:25px}.top{display:block}.badge{display:inline-block;margin-top:8px}nav,.tools{padding:10px 17px}main{grid-template-columns:330px 1fr}.detail{width:300px;right:8px;bottom:8px}}@media(max-width:650px){main{display:flex;flex-direction:column-reverse;height:auto;min-height:0}.mapwrap{height:440px}aside{height:550px;border-right:0}.detail{max-height:360px;width:calc(100% - 28px);right:14px}.tools small{margin:0}.summary{font-size:12px}.footer{padding:10px 17px}.mapnote{left:50px}.tools input{width:160px}}
 .map-status{position:absolute;left:12px;bottom:30px;z-index:550;background:#fffefa;padding:8px 12px;max-width:300px;border:1px solid #d7ddd4;border-radius:7px;font-size:12px}.map-status[hidden]{display:none}
 /* Mobile travel companion layout */
@@ -78,7 +78,7 @@
 body.help-open>nav,body.help-open>.tools,body.help-open>main,body.help-open>.mobile-view-toggle,body.help-open>.footer{display:none!important}
 @media(max-width:650px){.tools:not(.filters-open)>#help-link{display:inline-flex;margin-left:auto;min-height:34px;font-size:12px}.tools.filters-open>#help-link{grid-column:1/-1}.help-view{padding:9px 12px 38px}.help-top{padding:9px 0 4px}.help-top h2{font-size:27px}.help-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:8px 0 15px}.help-grid{grid-template-columns:minmax(0,1fr)}.help-pane h3{font-size:24px}.help-pane .table-scroll table{min-width:580px}body.help-open{overflow-y:auto;height:auto;min-height:100dvh}.phrase-tools input,.phrase-tools select{font-size:16px}.help-view button{min-height:42px}}
 .phrase-categories{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.phrase-categories button{border-radius:999px;font-size:13px;padding:7px 11px}.phrase-categories button[aria-pressed="true"]{background:var(--green);color:white;border-color:var(--green)}.phrase-categories button:focus-visible{outline:2px solid var(--green);outline-offset:2px}.phrase-group{margin:14px 0 22px}.phrase-group h4{font-size:16px;margin:0 0 7px}.phrase-grid article{display:grid;align-content:start;justify-items:start}.phrase-grid article p{margin:0 0 5px}.phrase-grid article .pinyin{margin:3px 0 8px}.phrase-grid article button{margin-top:3px}.phrase-grid .phrase-zh{margin-top:3px}
-</style></head><body><header><div class="eyebrow">A winter journey · 2 travellers</div><div class="top"><div><h1>Chengdu & Xiling Snow Mountain</h1><div class="summary">Bản đồ Thành Đô · 24/12–01/01 · Chặng Bangkok đến 03/01 trong Hỗ trợ</div></div><div class="badge">38 map pins · 9 days</div></div></header><nav id="days" aria-label="Select day"></nav><div class="tools"><button id="mobile-filters" type="button" aria-expanded="false" aria-controls="search">☷ Filters & actions</button><button id="all">All places</button><input id="search" placeholder="Tìm tên Việt / English / 中文…" aria-label="Search places"><select id="category" aria-label="Category"><option value="">Every category</option></select><button id="fit">Fit route</button><a id="help-link" class="help-link" href="#help">Hỗ trợ</a><small>China local time · Suggested times, not reservations</small></div><button id="mobile-toggle" class="mobile-view-toggle" type="button" aria-controls="timeline" aria-pressed="false">View itinerary</button><main><aside id="timeline"></aside><section class="mapwrap"><div id="map" aria-label="Interactive trip map"></div><div class="mapnote"><span><b class="routekey">– –</b> Lines show visit order, not roads or rail tracks. Dashed-border pins are approximate.</span></div><div id="map-status" class="map-status" role="status">Loading street map…</div><article class="detail hidden" id="detail"></article></section></main><div class="footer">Prepared from your screenshots and linked references · Shop hours/prices need reconfirmation · Map tiles require internet</div><section id="help-view" class="help-view" hidden aria-labelledby="help-title">
+</style></head><body><header><div class="eyebrow">Chuyến đi mùa đông · 2 người</div><div class="top"><div><h1>Chengdu · Xiling · Bangkok</h1><div class="summary">Bản đồ Thành Đô, Tây Lĩnh & Bangkok · 24/12–03/01</div></div><div class="badge">47 map pins · 11 days</div></div></header><nav id="days" aria-label="Select day"></nav><div class="tools"><button id="mobile-filters" type="button" aria-expanded="false" aria-controls="search">☷ Filters & actions</button><button id="all">All places</button><input id="search" placeholder="Tìm tên Việt / English / 中文 / ไทย…" aria-label="Search places"><select id="category" aria-label="Category"><option value="">Every category</option></select><button id="fit">Fit route</button><a id="help-link" class="help-link" href="#help">Hỗ trợ</a><small>Giờ địa phương · Giờ tham quan là dự kiến</small></div><button id="mobile-toggle" class="mobile-view-toggle" type="button" aria-controls="timeline" aria-pressed="false">View itinerary</button><main><aside id="timeline"></aside><section class="mapwrap"><div id="map" aria-label="Interactive trip map"></div><div class="mapnote"><span><b class="routekey">– –</b> Nét đứt nối thứ tự ghé, không phải tuyến chỉ đường. Pin viền đứt là vị trí gần đúng.</span></div><div id="map-status" class="map-status" role="status">Loading street map…</div><article class="detail hidden" id="detail"></article></section></main><div class="footer">Prepared from your screenshots and linked references · Shop hours/prices need reconfirmation · Map tiles require internet</div><section id="help-view" class="help-view" hidden aria-labelledby="help-title">
 <div class="help-top"><a href="#map" class="help-link" id="back-map">‹ Về bản đồ</a><div class="eyebrow">Sổ tay chuyến đi</div><h2 id="help-title">Hỗ trợ</h2><p>Thành Đô · Tây Lĩnh · Bangkok</p></div>
 <div id="help-nav" class="help-nav" aria-label="Các mục hỗ trợ">
 <a href="#help/notes" data-help="notes">Lưu ý đặt chỗ</a><a href="#help/phrases" data-help="phrases">Tiếng Trung</a><a href="#help/backlog" data-help="backlog">Điểm dự phòng</a><a href="#help/costs" data-help="costs">Chi phí</a>
@@ -798,6 +798,177 @@ const DATA={
       "history": "Công viên mở năm 1911 với tên Thiếu Thành, đổi tên thành Công viên Nhân Dân năm 1950.",
       "nearby": "Heming Teahouse / Trà xã Hạc Minh (鹤鸣茶社), hồ và lối đi bộ. Uống trà nếu còn chỗ; không cần chờ nếu đông.",
       "source": "https://sc.people.com.cn/n2/2021/0719/c345167-34826540.html"
+    },
+    {
+      "id": "bkk-airport",
+      "en": "Bangkok Suvarnabhumi Airport (BKK)",
+      "vi": "Sân bay Suvarnabhumi, Bangkok",
+      "zh": "ท่าอากาศยานสุวรรณภูมิ",
+      "py": "",
+      "cat": "Transit",
+      "lat": 13.69,
+      "lon": 100.7501,
+      "address": "999 หมู่ 1 ตำบลหนองปรือ อำเภอบางพลี สมุทรปราการ",
+      "hours": "01/01 đến 17:20 · 03/01 bay 11:20 (giờ Thái Lan).",
+      "cost": "Vé máy bay đã có; xe sân bay chưa đặt.",
+      "duration": "Ngày về: đến sân bay khoảng 08:20.",
+      "transport": "Đến Bangkok: Grab/taxi chính thức đi thẳng K.V.Mansion; hoặc Airport Rail Link tới Phaya Thai, đổi BTS hướng Kheha tới On Nut rồi đi bộ. Ngày về ưu tiên xe thẳng với vali.",
+      "region": "bangkok",
+      "precise": false,
+      "note": "Dùng mã BKK khi gọi xe, không phải sân bay Don Mueang (DMK)."
+    },
+    {
+      "id": "bkk-hotel",
+      "en": "K.V.Mansion",
+      "vi": "K.V.Mansion · khách sạn khu On Nut",
+      "zh": "เค.วี. แมนชั่น",
+      "py": "",
+      "cat": "Hotels",
+      "lat": 13.7048,
+      "lon": 100.603,
+      "address": "90 สุขุมวิท 81 พระโขนง กรุงเทพฯ 10260",
+      "hours": "01–03/01 · 2 đêm; trả phòng sáng ngày 03.",
+      "cost": "Đã đặt; chi phí xem trong Hỗ trợ.",
+      "duration": "2 đêm",
+      "transport": "Ở ngõ Sukhumvit 81. Từ BTS On Nut (E9) đi bộ theo bản đồ, hoặc đi thẳng Grab/taxi từ BKK.",
+      "region": "bangkok",
+      "precise": false,
+      "nearby": "BTS On Nut, đồ ăn quanh đường Sukhumvit 81. Tối đến muộn thì ăn gần phòng."
+    },
+    {
+      "id": "bkk-onnut",
+      "en": "On Nut BTS & Sukhumvit 81",
+      "vi": "Khu On Nut và ngõ Sukhumvit 81",
+      "zh": "อ่อนนุช / สุขุมวิท 81",
+      "py": "",
+      "cat": "Transit",
+      "lat": 13.7057,
+      "lon": 100.601,
+      "address": "สถานีรถไฟฟ้าบีทีเอสอ่อนนุช ถนนสุขุมวิท",
+      "hours": "Tối 01/01, nếu còn sức sau khi nhận phòng.",
+      "cost": "Ăn uống tùy chọn.",
+      "duration": "30–60 phút",
+      "transport": "Đi bộ từ K.V.Mansion. Hôm sau đi BTS từ On Nut E9 đến Asok E4, đổi MRT tại Sukhumvit BL22.",
+      "region": "bangkok",
+      "precise": false,
+      "note": "Đây là gợi ý ăn tối ngay khu khách sạn, không mặc định quán nào còn mở dịp lễ."
+    },
+    {
+      "id": "bkk-palace",
+      "en": "Grand Palace & Wat Phra Kaew",
+      "vi": "Đại Hoàng cung và Chùa Phật Ngọc",
+      "zh": "พระบรมมหาราชวัง / วัดพระแก้ว",
+      "py": "",
+      "cat": "Culture",
+      "lat": 13.7502,
+      "lon": 100.4913,
+      "address": "ถนนหน้าพระลาน พระนคร กรุงเทพฯ",
+      "hours": "Giờ công bố thường 08:30–15:30; đối chiếu thông báo 02/01 trước khi đi.",
+      "cost": "500 THB/người theo trang chính thức, chưa mua.",
+      "duration": "1½–2 giờ",
+      "transport": "Từ On Nut đi BTS đến Asok → MRT Sukhumvit đến Sanam Chai → đi bộ/xe ngắn tới cổng theo thông báo của cung điện.",
+      "region": "bangkok",
+      "precise": false,
+      "history": "Cung điện và chùa Phật Ngọc gắn với thời vua Rama I lập kinh đô Bangkok từ năm 1782.",
+      "nearby": "Đi bộ sang Wat Pho. Nếu cung điện đóng một phần hoặc hàng quá dài, bỏ qua và dành thêm thời gian cho Wat Pho hay Museum Siam.",
+      "note": "Mặc áo che vai và quần/váy dài phù hợp. Không mua vé hoặc tin lời mời chuyển hướng từ người ngoài cổng; kiểm tra thông báo chính thức.",
+      "source": "https://www.royalgrandpalace.th/en/visit/practical-information"
+    },
+    {
+      "id": "bkk-watpho",
+      "en": "Wat Pho / Temple of the Reclining Buddha",
+      "vi": "Wat Pho · Chùa Phật Nằm",
+      "zh": "วัดโพธิ์ / วัดพระเชตุพนวิมลมังคลาราม",
+      "py": "",
+      "cat": "Culture",
+      "lat": 13.7465,
+      "lon": 100.4933,
+      "address": "2 ถนนสนามไชย พระนคร กรุงเทพฯ",
+      "hours": "Trang chùa niêm yết 08:00–19:30; kiểm tra dịp lễ.",
+      "cost": "300 THB/người theo trang chùa, chưa mua.",
+      "duration": "60–90 phút",
+      "transport": "Đi bộ từ Đại Hoàng cung hoặc ga MRT Sanam Chai. Ăn trưa và nghỉ quanh khu Tha Tien.",
+      "region": "bangkok",
+      "precise": false,
+      "history": "Nổi tiếng với tượng Phật nằm, cũng là một trung tâm lâu đời về tri thức và y học cổ truyền Thái.",
+      "nearby": "Bến Tha Tien, Museum Siam và các hàng ăn quanh phố cổ.",
+      "source": "https://www.watpho.com/en/contact/plan"
+    },
+    {
+      "id": "bkk-tha-tien",
+      "en": "Tha Tien Pier & Riverside",
+      "vi": "Bến Tha Tien và bờ sông Chao Phraya",
+      "zh": "ท่าเตียน / แม่น้ำเจ้าพระยา",
+      "py": "",
+      "cat": "Nature",
+      "lat": 13.7466,
+      "lon": 100.4899,
+      "address": "ท่าเตียน ถนนมหาราช พระนคร กรุงเทพฯ",
+      "hours": "Buổi chiều; kiểm tra phà và giờ về tại bến.",
+      "cost": "Phà và ăn uống tính riêng; chưa mua.",
+      "duration": "45–90 phút",
+      "transport": "Từ Wat Pho đi bộ tới bến. Nếu muốn vào Wat Arun, qua phà sang bờ Thonburi trước giờ đóng cửa; sau đó quay lại bờ Tha Tien để nhìn toàn cảnh tháp.",
+      "region": "bangkok",
+      "precise": false,
+      "nearby": "Ngắm Wat Arun từ phía đối diện lúc nắng dịu; nếu trời xấu, chọn Museum Siam thay vì cố qua sông.",
+      "source": "https://monitor.bangkok.go.th/expat/transportation"
+    },
+    {
+      "id": "bkk-watarun",
+      "en": "Wat Arun / Temple of Dawn",
+      "vi": "Wat Arun · Chùa Bình Minh",
+      "zh": "วัดอรุณราชวราราม",
+      "py": "",
+      "cat": "Culture",
+      "lat": 13.7438,
+      "lon": 100.4889,
+      "address": "34 ถนนอรุณอมรินทร์ บางกอกใหญ่ กรุงเทพฯ",
+      "hours": "Chỉ ghé khi còn đủ giờ và phà hoạt động.",
+      "cost": "Kiểm tra giá ở quầy; chưa mua.",
+      "duration": "45–75 phút",
+      "transport": "Qua sông từ Tha Tien. Nếu mệt, nhìn từ bờ Tha Tien thay vì vào chùa.",
+      "region": "bangkok",
+      "precise": false,
+      "history": "Ngôi chùa gắn với thời kinh đô Thonburi. Tháp chính nổi bật với các mảnh gốm và sứ trang trí.",
+      "source": "https://www.tourismthailand.org/Attraction/wat-arun-ratchawararam-ratchawaramahawihan"
+    },
+    {
+      "id": "bkk-yaowarat",
+      "en": "Yaowarat / Bangkok Chinatown",
+      "vi": "Yaowarat · Phố người Hoa Bangkok",
+      "zh": "ถนนเยาวราช",
+      "py": "",
+      "cat": "Culture",
+      "lat": 13.7399,
+      "lon": 100.5106,
+      "address": "ถนนเยาวราช สัมพันธวงศ์ กรุงเทพฯ",
+      "hours": "Tối 02/01 nếu hai bạn còn sức.",
+      "cost": "Ăn uống linh hoạt.",
+      "duration": "60–90 phút",
+      "transport": "Từ Sanam Chai đi MRT Blue Line tới Wat Mangkon (BL29), rồi đi bộ. Về On Nut: MRT Wat Mangkon → Sukhumvit, đổi BTS ở Asok.",
+      "region": "bangkok",
+      "precise": false,
+      "nearby": "Biển hiệu phố Hoa và các món ăn đường phố; nếu không muốn chen đông, ăn gần chỗ ở rồi nghỉ.",
+      "source": "https://www.tourismthailand.org/Articles/the-adventure-through-bangkok-s-chinatown"
+    },
+    {
+      "id": "bkk-museum",
+      "en": "Museum Siam",
+      "vi": "Bảo tàng Siam",
+      "zh": "มิวเซียมสยาม",
+      "py": "",
+      "cat": "Culture",
+      "lat": 13.7441,
+      "lon": 100.4941,
+      "address": "4 ถนนสนามไชย พระนคร กรุงเทพฯ",
+      "hours": "Điểm dự phòng khi trời mưa hoặc muốn giảm số chùa; kiểm tra giờ theo ngày.",
+      "cost": "Kiểm tra bảng giá chính thức.",
+      "duration": "1–2 giờ",
+      "transport": "Cạnh ga MRT Sanam Chai; đi bộ từ Wat Pho.",
+      "region": "bangkok",
+      "precise": false,
+      "nearby": "Triển lãm về bản sắc và đời sống Thái; chọn thay một điểm, không cần chèn thêm.",
+      "source": "https://www.museumsiam.org/"
     }
   ],
   "days": [
@@ -1067,7 +1238,7 @@ const DATA={
     {
       "id": "01",
       "label": "1 Jan · Thành Đô → Bangkok",
-      "subtitle": "Moon Crescent → Thiên Phủ T1 → Bangkok · giờ bay theo địa phương",
+      "subtitle": "Chuyến 3U3935 → nhận phòng K.V.Mansion → ăn tối gần On Nut",
       "stops": [
         {
           "id": "h3",
@@ -1079,7 +1250,75 @@ const DATA={
           "id": "tfu",
           "time": "15:05 TQ → 17:20 Thái Lan",
           "what": "3U3935: Chengdu Tianfu (TFU) → Bangkok Suvarnabhumi (BKK).",
-          "leg": "Sau khi đến BKK, đi xe thẳng đến K.V.Mansion hoặc Airport Rail Link tới Phaya Thai rồi BTS hướng Kheha đến On Nut (อ่อนนุช) và nối đi bộ/taxi tùy hành lý."
+          "leg": "3U3935 đến BKK lúc 17:20 giờ Thái Lan. Thái Lan và Việt Nam cùng múi giờ, chậm hơn Trung Quốc một giờ."
+        },
+        {
+          "id": "bkk-airport",
+          "time": "17:20 · giờ Thái Lan",
+          "what": "Nhập cảnh, lấy vali, ra khu đón xe. Chuẩn bị TDAC trước khi đến.",
+          "leg": "Ưu tiên Grab/taxi thẳng tới Sukhumvit 81. Nếu đi tàu: Airport Rail Link → Phaya Thai → BTS hướng Kheha đến On Nut (E9)."
+        },
+        {
+          "id": "bkk-hotel",
+          "time": "Buổi tối · sau khi đến",
+          "what": "Nhận phòng K.V.Mansion. Không đặt lịch cố định sau chuyến bay.",
+          "leg": ""
+        },
+        {
+          "id": "bkk-onnut",
+          "time": "Ăn tối · nếu còn sức",
+          "what": "Đi bộ tìm đồ ăn quanh On Nut hoặc mua mang về gần khách sạn. Nghỉ sớm.",
+          "leg": ""
+        }
+      ],
+      "optional": []
+    },
+    {
+      "id": "02",
+      "label": "2 Jan · Phố cổ Bangkok",
+      "subtitle": "Lịch nháp · Đại Hoàng cung → Wat Pho → sông Chao Phraya",
+      "stops": [
+        {
+          "id": "bkk-palace",
+          "time": "08:00 rời On Nut · 09:15 tới khu cung điện",
+          "what": "Vào Đại Hoàng cung và Chùa Phật Ngọc trước khi đông. Nếu đóng/đợi lâu, đi thẳng Wat Pho.",
+          "leg": "BTS On Nut → Asok, đổi MRT Sukhumvit → Sanam Chai, rồi đi bộ. Dự trù 60–75 phút cả chặng."
+        },
+        {
+          "id": "bkk-watpho",
+          "time": "Khoảng 11:30–14:00 · gồm giờ ăn",
+          "what": "Xem tượng Phật nằm; ăn trưa và nghỉ gần Tha Tien. Không cần chen thêm điểm lúc trưa.",
+          "leg": "Đi bộ từ khu cung điện. Khung giờ là dự kiến, không phải vé đặt."
+        },
+        {
+          "id": "bkk-tha-tien",
+          "time": "14:30–17:45 · tùy sức",
+          "what": "Dạo bờ sông. Nếu muốn xem Wat Arun bên trong, qua phà đầu chiều rồi quay lại Tha Tien để ngắm tháp lúc chiều muộn.",
+          "leg": "Nếu mệt, ở bờ đông và bỏ phà. Museum Siam là phương án trong nhà, thay cho một điểm khác."
+        }
+      ],
+      "optional": [
+        "bkk-watarun",
+        "bkk-yaowarat",
+        "bkk-museum"
+      ]
+    },
+    {
+      "id": "03",
+      "label": "3 Jan · Bangkok → TP.HCM",
+      "subtitle": "Trả phòng sớm → sân bay Suvarnabhumi → VN600",
+      "stops": [
+        {
+          "id": "bkk-hotel",
+          "time": "07:00–07:15 · giờ gợi ý",
+          "what": "Trả phòng và đi thẳng BKK; không xếp điểm tham quan buổi sáng.",
+          "leg": "Hẹn xe từ tối hôm trước hoặc gọi Grab/taxi. Nếu mất xe hoặc đường kẹt, kiểm tra phương án BTS + Airport Rail Link trước khi đổi."
+        },
+        {
+          "id": "bkk-airport",
+          "time": "08:20 mục tiêu · 11:20 cất cánh",
+          "what": "Làm thủ tục cho VN600 Bangkok Suvarnabhumi → Tân Sơn Nhất, đến 13:10 giờ Việt Nam.",
+          "leg": "BKK, không phải DMK. Kiểm tra lại giờ bay và quầy trên vé."
         }
       ],
       "optional": []
@@ -1210,6 +1449,21 @@ const DATA={
       "Công viên Nhân Dân · chuyên đề lịch sử",
       "Mốc mở cửa và đổi tên.",
       "https://sc.people.com.cn/n2/2021/0719/c345167-34826540.html"
+    ],
+    [
+      "Bangkok · sơ đồ đi lại của thành phố",
+      "BTS, MRT, Airport Rail Link và bến Tha Tien.",
+      "https://monitor.bangkok.go.th/expat/transportation"
+    ],
+    [
+      "Bangkok · lịch Đại Hoàng cung",
+      "Kiểm tra lịch đặc biệt ngày 02/01; vé tham quan chưa mua.",
+      "https://www.royalgrandpalace.th/en/schedules/"
+    ],
+    [
+      "Wat Pho · thông tin tham quan",
+      "Giờ và phí đang niêm yết, có thể đổi dịp lễ.",
+      "https://www.watpho.com/en/contact/plan"
     ]
   ],
   "backlog": [
@@ -1908,7 +2162,7 @@ const DATA={
 };
 const byId=Object.fromEntries(DATA.places.map(p=>[p.id,p]));let day=DATA.days.some(d=>d.id===new URLSearchParams(location.search).get('day'))?new URLSearchParams(location.search).get('day'):'24',showAll=false,map=null,markers={},layer=null,selected=null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const amap=p=>p.mapUrl||'https://uri.amap.com/search?keyword='+encodeURIComponent(p.zh+' '+p.address)+'&city='+encodeURIComponent('成都')+'&view=map&src=travelplan';
+const amap=p=>p.region==='bangkok'?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.en+' '+p.address):p.mapUrl||'https://uri.amap.com/search?keyword='+encodeURIComponent(p.zh+' '+p.address)+'&city='+encodeURIComponent('成都')+'&view=map&src=travelplan';
 if(window.L){map=L.map('map',{scrollWheelZoom:true}).setView([30.66,104.06],12);const status=document.getElementById('map-status');
 map.attributionControl.addAttribution('<a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors');
 try {
@@ -1927,10 +2181,10 @@ function card(p,extra=''){return `<div class="card ${selected===p.id?'selected':
 function render(){let d=DATA.days.find(d=>d.id===day),visible=chosen(),ids=new Set(visible.map(p=>p.id)),tl=document.getElementById('timeline');document.querySelectorAll('[data-day]').forEach(b=>b.classList.toggle('active',!showAll&&b.dataset.day===day));document.getElementById('all').classList.toggle('active',showAll);
  if(showAll){tl.innerHTML=`<h2>Your saved places</h2><div class="intro">Every place is retained. Select a card for transport, pinyin, address and navigation.</div><div class="count">${visible.length} of ${DATA.places.length} places and travel anchors shown</div>`+visible.map(p=>`<div class="allcard">${card(p,`<div class="count">${esc(p.cat)} · ${esc(p.duration)} · ${p.precise?'Sourced point / centre':'Approximate area'}</div>`)}</div>`).join('')}else{tl.innerHTML=`<h2>${esc(d.label)}</h2><div class="intro">${esc(d.subtitle)}</div>`+d.stops.map((s,i)=>ids.has(s.id)?`<div class="stop" data-n="${i+1}"><div class="time">${esc(s.time)}</div>${card(byId[s.id],`<p class="what">${esc(s.what)}</p>`)}${s.leg?`<div class="leg">↳ ${esc(s.leg)}</div>`:''}</div>`:'').join('')+(d.optional.length?'<h3 class="listheading">Optional / swap in</h3><div class="intro">Choose an alternative; do not squeeze every stop into the day.</div><div class="optional">'+d.optional.filter(id=>ids.has(id)).map(id=>`<button data-place="${id}">${esc(byId[id].en)}<br><span class="vi" lang="vi">${esc(byId[id].vi)}</span></button>`).join('')+'</div>':'');}
  tl.querySelectorAll('[data-place]').forEach(e=>{e.onclick=()=>select(e.dataset.place);e.onkeydown=v=>{if(v.key==='Enter'||v.key===' '){v.preventDefault();select(e.dataset.place)}}});
- if(map){layer.clearLayers();markers={};visible.forEach(p=>{let idx=d.stops.findIndex(s=>s.id===p.id),n=!showAll&&idx>=0?String(idx+1):p.cat==='Hotels'?'H':p.cat==='Transit'?'↗':'•';let cl=!p.precise?' approx':'';cl+=p.cat==='Hotels'?' hotel':p.cat==='Transit'?' transit':!showAll&&d.optional.includes(p.id)?' optionalpin':'';let m=L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',html:`<div class="pin${cl}">${n}</div>`,iconSize:[29,29],iconAnchor:[14,14]})}).addTo(layer).bindTooltip(esc(`${p.en} · ${p.vi}`)+(p.precise?'':' · approximate area'));m.on('click',()=>select(p.id));markers[p.id]=m;});if(!showAll){let route=d.stops.filter(s=>ids.has(s.id)).map(s=>[byId[s.id].lat,byId[s.id].lon]);if(route.length>1)L.polyline(route,{color:'#bd7547',weight:3,dashArray:'6 9',opacity:.8,interactive:false}).addTo(layer)}fit();}
+ if(map){layer.clearLayers();markers={};visible.forEach(p=>{let idx=d.stops.findIndex(s=>s.id===p.id),n=!showAll&&idx>=0?String(idx+1):p.cat==='Hotels'?'H':p.cat==='Transit'?'↗':'•';let cl=!p.precise?' approx':'';cl+=p.cat==='Hotels'?' hotel':p.cat==='Transit'?' transit':!showAll&&d.optional.includes(p.id)?' optionalpin':'';let m=L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',html:`<div class="pin${cl}">${n}</div>`,iconSize:[29,29],iconAnchor:[14,14]})}).addTo(layer).bindTooltip(esc(`${p.en} · ${p.vi}`)+(p.precise?'':' · approximate area'));m.on('click',()=>select(p.id));markers[p.id]=m;});if(!showAll){for(const region of ['china','bangkok']){let route=d.stops.filter(s=>ids.has(s.id)&&(byId[s.id].region||'china')===region).map(s=>[byId[s.id].lat,byId[s.id].lon]);if(route.length>1)L.polyline(route,{color:'#bd7547',weight:3,dashArray:'6 9',opacity:.8,interactive:false}).addTo(layer)}}fit();}
 }
-function fit(){if(!map)return;let ps=chosen();if(ps.length)map.fitBounds(L.latLngBounds(ps.map(p=>[p.lat,p.lon])),{padding:[45,45],maxZoom:14});}
-function select(id){selected=id;let p=byId[id],el=document.getElementById('detail');el.classList.remove('hidden');el.innerHTML=`<button class="close" aria-label="Close details" onclick="document.getElementById('detail').classList.add('hidden')">×</button><div class="tag">${esc(p.cat)} · ${p.precise?'Sourced point / centre':'Approximate area pin'}</div><h2>${esc(p.en)}</h2>${p.vi?`<div class="vi" lang="vi">${esc(p.vi)}</div>`:''}<div class="zh">${esc(p.zh)}</div><div class="pinyin">${esc(p.py)}</div><dl><dt>Address</dt><dd>${esc(p.address)}</dd><dt>Hours</dt><dd>${esc(p.hours)}</dd><dt>Allow</dt><dd>${esc(p.duration)}</dd><dt>Budget</dt><dd>${esc(p.cost)}</dd></dl><p><b>How to get there</b><br>${esc(p.transport)}</p>${p.nearby?`<p lang="vi"><b>Chơi gì gần đây?</b><br>${esc(p.nearby)}</p>`:''}${p.history?`<p lang="vi"><b>Lịch sử & câu chuyện</b><br>${esc(p.history)}${p.source?` <a class="link" href="${esc(p.source)}" target="_blank" rel="noopener">Nguồn ↗</a>`:''}</p>`:''}${p.note?`<p class="warning">${esc(p.note)}</p>`:''}<div class="actions"><a class="link" target="_blank" rel="noopener" href="${amap(p)}">Find exact place in Amap ↗</a><button id="copyaddress">Copy Chinese address</button></div><p class="count">Shop hours and average spending are screenshot references, not dated bookings. Amap opens a search to help you verify the matching branch.</p>`;el.querySelector('#copyaddress').onclick=async function(){let t=p.zh+'\n'+p.address;try{await navigator.clipboard.writeText(t);this.textContent='Copied'}catch{prompt('Copy this address:',t)}};if(map){map.flyTo([p.lat,p.lon],Math.max(map.getZoom(),p.id==='donglin'||p.id==='jaja'?12:14),{duration:.6})}document.querySelectorAll('.card').forEach(e=>e.classList.toggle('selected',e.dataset.place===id));}
+function fit(){if(!map)return;let ps=chosen();if(!showAll&&day==='01'&&ps.some(p=>p.region==='bangkok'))ps=ps.filter(p=>p.region==='bangkok');if(ps.length)map.fitBounds(L.latLngBounds(ps.map(p=>[p.lat,p.lon])),{padding:[45,45],maxZoom:14});}
+function select(id){selected=id;let p=byId[id],el=document.getElementById('detail');el.classList.remove('hidden');el.innerHTML=`<button class="close" aria-label="Close details" onclick="document.getElementById('detail').classList.add('hidden')">×</button><div class="tag">${esc(p.cat)} · ${p.precise?'Sourced point / centre':'Approximate area pin'}</div><h2>${esc(p.en)}</h2>${p.vi?`<div class="vi" lang="vi">${esc(p.vi)}</div>`:''}<div class="zh">${esc(p.zh)}</div><div class="pinyin">${esc(p.py)}</div><dl><dt>Address</dt><dd>${esc(p.address)}</dd><dt>Hours</dt><dd>${esc(p.hours)}</dd><dt>Allow</dt><dd>${esc(p.duration)}</dd><dt>Budget</dt><dd>${esc(p.cost)}</dd></dl><p><b>How to get there</b><br>${esc(p.transport)}</p>${p.nearby?`<p lang="vi"><b>Chơi gì gần đây?</b><br>${esc(p.nearby)}</p>`:''}${p.history?`<p lang="vi"><b>Lịch sử & câu chuyện</b><br>${esc(p.history)}${p.source?` <a class="link" href="${esc(p.source)}" target="_blank" rel="noopener">Nguồn ↗</a>`:''}</p>`:''}${p.note?`<p class="warning">${esc(p.note)}</p>`:''}<div class="actions"><a class="link" target="_blank" rel="noopener" href="${amap(p)}">${p.region==='bangkok'?'Mở trong Google Maps ↗':'Tìm trên Amap ↗'}</a><button id="copyaddress">${p.region==='bangkok'?'Chép địa chỉ tiếng Thái':'Chép địa chỉ tiếng Trung'}</button></div><p class="count">Shop hours and average spending are screenshot references, not dated bookings. Liên kết bản đồ mở kết quả tìm theo tên và địa chỉ; pin nét đứt chỉ vị trí gần đúng.</p>`;el.querySelector('#copyaddress').onclick=async function(){let t=p.zh+'\n'+p.address;try{await navigator.clipboard.writeText(t);this.textContent='Copied'}catch{prompt('Copy this address:',t)}};if(map){map.flyTo([p.lat,p.lon],Math.max(map.getZoom(),p.id==='donglin'||p.id==='jaja'?12:14),{duration:.6})}document.querySelectorAll('.card').forEach(e=>e.classList.toggle('selected',e.dataset.place===id));}
 const mobileToggle=document.getElementById('mobile-toggle');
 function setMobileList(on){document.body.classList.toggle('mobile-list',on);mobileToggle.textContent=on?'View map':'View itinerary';mobileToggle.setAttribute('aria-pressed',String(on));if(!on&&map)setTimeout(()=>map.invalidateSize(),80);}
 mobileToggle.onclick=()=>setMobileList(!document.body.classList.contains('mobile-list'));
