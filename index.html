@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chengdu & Xiling Snow Mountain · Your winter route</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.css"><style>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chengdu & Xiling Snow Mountain · Your winter route</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.css"><style>
 :root{--ink:#23392f;--muted:#69756d;--paper:#f7f5ee;--line:#dddeda;--green:#2b674e;--gold:#ba693a}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 system-ui,sans-serif}header{padding:23px 30px 15px;border-bottom:1px solid var(--line);background:#fffdf7}h1{font-family:Georgia,serif;font-weight:normal;font-size:31px;line-height:1.1;margin:4px 0 10px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}.top{display:flex;align-items:center;justify-content:space-between;gap:20px}.summary{color:var(--muted);font-size:13px}.badge{background:#e8eee5;border-radius:20px;padding:6px 12px;white-space:nowrap}button,select,input{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:white;color:var(--ink);border-radius:7px;padding:8px 11px}button:hover{border-color:var(--green)}button.active{background:var(--green);color:white;border-color:var(--green)}nav{display:flex;gap:7px;overflow:auto;padding:12px 30px;background:#fffdf7}nav button{white-space:nowrap;font-size:12px}.tools{display:flex;gap:8px;align-items:center;padding:10px 30px;border-bottom:1px solid var(--line);flex-wrap:wrap}.tools input{width:210px}.tools input,.tools select{background:white;border:1px solid var(--line);padding:8px;border-radius:6px}.tools small{margin-left:auto;color:var(--muted)}main{display:grid;grid-template-columns:390px 1fr;height:calc(100vh - 245px);min-height:500px}aside{overflow:auto;padding:22px 22px 40px;border-right:1px solid var(--line)}h2{font:normal 24px Georgia;margin:0 0 5px}h3{font-size:15px;margin:0 0 3px}.intro{color:var(--muted);font-size:13px;margin-bottom:18px}.stop{position:relative;border-left:2px solid #ccdbcf;padding:0 0 20px 20px;margin-left:13px}.stop:before{content:attr(data-n);position:absolute;left:-14px;top:0;width:25px;height:25px;background:var(--green);color:white;border-radius:50%;text-align:center;font-size:12px;line-height:25px}.time{font-size:11px;letter-spacing:.7px;color:var(--gold);font-weight:750;margin-bottom:6px}.card{background:#fffefb;border:1px solid var(--line);padding:12px;border-radius:10px;cursor:pointer}.card:hover,.card.selected{border-color:var(--green);box-shadow:0 2px 10px #263e3010}.zh{font-size:14px}.pinyin{font-size:12px;color:var(--muted)}.what{font-size:13px;margin:9px 0 0}.leg{font-size:12px;color:var(--muted);margin:8px 0 0;padding:8px;background:#eaf0e8;border-radius:5px}.optional{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.optional button{font-size:12px}.mapwrap{position:relative;min-width:0;background:#e8ece3}#map{height:100%;width:100%;z-index:0}.mapnote{position:absolute;top:12px;left:55px;right:15px;z-index:500;pointer-events:none;font-size:11px;color:#37493e}.mapnote span{display:inline-block;background:#fffefaee;padding:6px 9px;border-radius:6px;box-shadow:0 2px 10px #0001}.detail{position:absolute;bottom:16px;right:16px;z-index:600;background:#fffefbf5;border:1px solid #d7ddd4;border-radius:13px;width:355px;max-height:75%;overflow:auto;box-shadow:0 10px 35px #20332624;padding:19px}.detail.hidden{display:none}.close{float:right;padding:1px 8px;border:0;background:transparent;font-size:22px}.tag{display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:var(--green);background:#edf1e8;border-radius:4px;padding:3px 6px;margin-bottom:8px}.detail h2{font-size:23px;margin:0 25px 7px 0}.detail p{margin:10px 0;font-size:13px}.detail dl{display:grid;grid-template-columns:70px 1fr;gap:8px;font-size:12px;border-top:1px solid var(--line);padding-top:12px}.detail dt{color:var(--muted)}.detail dd{margin:0}.link{color:var(--green);font-weight:650;text-decoration:none}.actions{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:12px}.actions a{font-size:12px;padding:7px;border:1px solid var(--line);border-radius:5px}.pin{border-radius:50%;background:var(--green);border:2px solid white;color:white;width:29px;height:29px;line-height:25px;text-align:center;box-shadow:0 2px 5px #0004;font-size:12px;font-weight:bold}.pin.optionalpin{background:#b27648}.pin.approx{border-style:dashed}.pin.hotel{background:#4b627c}.pin.transit{background:#666}.allcard{margin:0 0 10px}.footer{padding:9px 30px;color:var(--muted);font-size:11px;background:#fffdf7;border-top:1px solid var(--line)}dialog{border:1px solid var(--line);border-radius:14px;max-width:740px;width:92%;max-height:85vh;padding:25px;color:var(--ink);background:var(--paper)}dialog::backdrop{background:#132d2580}dialog li{margin:14px 0}.warning{padding:12px;background:#f4eadc;border-radius:7px;font-size:12px}.count{font-size:11px;color:var(--muted);margin:12px 0}.listheading{margin:24px 0 7px}.mapfallback{position:absolute;left:30px;top:80px;max-width:400px;padding:20px;background:white;border-radius:10px;z-index:3}.routekey{color:var(--gold)}@media(max-width:850px){header{padding:17px}h1{font-size:25px}.top{display:block}.badge{display:inline-block;margin-top:8px}nav,.tools{padding:10px 17px}main{grid-template-columns:330px 1fr}.detail{width:300px;right:8px;bottom:8px}}@media(max-width:650px){main{display:flex;flex-direction:column-reverse;height:auto;min-height:0}.mapwrap{height:440px}aside{height:550px;border-right:0}.detail{max-height:360px;width:calc(100% - 28px);right:14px}.tools small{margin:0}.summary{font-size:12px}.footer{padding:10px 17px}.mapnote{left:50px}.tools input{width:160px}}
 .map-status{position:absolute;left:12px;bottom:30px;z-index:550;background:#fffefa;padding:8px 12px;max-width:300px;border:1px solid #d7ddd4;border-radius:7px;font-size:12px}.map-status[hidden]{display:none}
 /* Mobile travel companion layout */
@@ -72,7 +72,29 @@
 }
 @media(min-width:651px){#mobile-filters{display:none}}
 .vi{font-size:13px;font-weight:600;color:var(--green);margin-bottom:3px}
-</style></head><body><header><div class="eyebrow">A winter journey · 2 travellers</div><div class="top"><div><h1>Chengdu & Xiling Snow Mountain</h1><div class="summary">24 December 2026 – 1 January 2027 · Cafés, old streets, art & snow mountains</div></div><div class="badge">34 map pins · 9 days</div></div></header><nav id="days" aria-label="Select day"></nav><div class="tools"><button id="mobile-filters" type="button" aria-expanded="false" aria-controls="search">☷ Filters & actions</button><button id="all">All places</button><input id="search" placeholder="Search English / Việt / 中文…" aria-label="Search places"><select id="category" aria-label="Category"><option value="">Every category</option></select><button id="fit">Fit route</button><button id="info">Bookings & travel notes</button><small>China local time · Suggested times, not reservations</small></div><button id="mobile-toggle" class="mobile-view-toggle" type="button" aria-controls="timeline" aria-pressed="false">View itinerary</button><main><aside id="timeline"></aside><section class="mapwrap"><div id="map" aria-label="Interactive trip map"></div><div class="mapnote"><span><b class="routekey">– –</b> Lines show visit order, not roads or rail tracks. Dashed-border pins are approximate.</span></div><div id="map-status" class="map-status" role="status">Loading street map…</div><article class="detail hidden" id="detail"></article></section></main><div class="footer">Prepared from your screenshots and linked references · Shop hours/prices need reconfirmation · Map tiles require internet · Return flight still needed</div><dialog id="notes"><button class="close" onclick="document.getElementById('notes').close()" aria-label="Close">×</button><h2>Before you travel</h2><p class="warning">Coach, cable-car and show times here are planning windows. Nothing new has been booked. Approximate pins indicate neighbourhoods, not confirmed entrances; use the Chinese address for last-mile navigation.</p><ul><li><b>Arrival:</b> Dec 24, 3U3904, SGN Terminal 2 at 09:00 → TFU Terminal 1 at 13:35. Vietnam and China use different local times.</li><li><b>Stays:</b> Dec 24–27 Huaguoshan; Dec 27–28 Muxue Homestay (one night), Xiling Town; Dec 28 Chengdu (one night still needed); Dec 29–Jan 1 Moon Crescent. Check the Moon Crescent checkout time: the booking summary’s “12:00 AM” is ambiguous.</li><li><b>Xe Tây Lĩnh:</b> Ngày 27 đi thẳng tới Muxue hoặc tàu đến ga Đại Ấp rồi nối taxi. Ngày 28 nhờ chủ nhà hẹn xe tới cổng sau; ưu tiên xe về Thành Đô đặt trước. Xe khách 17:00 chỉ là mốc tham khảo.</li><li><b>Mountain day:</b> Check ski and trail operations, same-day return cable-car tickets and the last descent. Confirm luggage storage or arrange a return stop at Muxue. Use the rear ski-area entrance (后山), not Dafeishui. Wear warm layers and shoes with grip.</li><li><b>Transit area:</b> Xiling Snow Mountain is in Dayi County, Chengdu, within the published Sichuan area for 240-hour visa-free transit. Individual entry remains subject to border approval.</li><li><b>Transport estimates:</b> All city travel ranges are planning allowances, not live routing. Check Amap before leaving; station exits, traffic and winter conditions can change them.</li><li><b>Optional places:</b> Qiaoyiqiao and Donglin require a substantial detour. Use them as replacements for a half-day. Xuhucha, MONDOLI, Daqi and Baijiaban are alternatives, not compulsory extra stops.</li><li><b>Jan 1:</b> Departure time and airport are unknown. The airport route shown applies only if you depart from TFU. CTU is a different airport.</li></ul><h2>Sources & confidence</h2><div id="sources"></div><p class="count">No passenger names, ticket numbers or hotel confirmation numbers are included.</p></dialog><script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script><script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.1/leaflet-maplibre-gl.js"></script><script>
+
+[hidden]{display:none!important}.help-link{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 13px;color:var(--green);font-weight:700;text-decoration:none;border:1px solid #c4d3c4;border-radius:8px;background:#fffdf7}.help-link:hover,.help-nav a:hover{border-color:var(--green)}.help-link:focus-visible,.help-nav a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.help-view{max-width:1080px;margin:auto;padding:22px 24px 45px}.help-top{position:relative;padding:14px 0 8px}.help-top .help-link{float:right}.help-top h2{font-size:35px;margin:4px 0}.help-top p{margin:4px 0;color:var(--muted)}.help-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:10px 0 20px}.help-nav a{text-align:center;color:var(--green);background:#fffdf7;border:1px solid var(--line);border-radius:8px;padding:9px 7px;text-decoration:none;font-weight:650}.help-nav a[aria-current]{color:#fff;background:var(--green);border-color:var(--green)}.help-pane h3{font:normal 26px Georgia}.help-pane p{margin:7px 0 12px}.help-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.help-grid article{border:1px solid var(--line);border-radius:9px;padding:13px 15px;background:#fffdf7}.help-grid h4{margin:0 0 6px;font-size:16px}.help-grid ul{padding-left:18px;margin:8px 0}.help-grid li{margin:4px 0}.help-grid .eyebrow{letter-spacing:.8px}.help-grid .phrase-zh{font-size:16px;font-weight:650;line-height:1.6}.phrase-tools{display:flex;gap:10px;flex-wrap:wrap}.phrase-tools label{display:grid;gap:3px;color:var(--muted)}.phrase-tools input,.phrase-tools select{padding:8px;border:1px solid var(--line);border-radius:7px;max-width:100%;min-height:42px;font:inherit;background:white}.phrase-tools label:first-child{flex:1 0 180px}.help-sources{margin:14px 0;border:1px solid var(--line);background:#fffef9;border-radius:8px;padding:12px}.help-sources summary{cursor:pointer;font-weight:700}.table-scroll{overflow-x:auto;margin:14px 0 0;max-width:100%}.help-pane table{border-collapse:collapse;width:100%;background:#fffdf7;text-align:left}.help-pane th,.help-pane td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}.help-pane th{background:#eaf0e8}.money{white-space:nowrap;font-variant-numeric:tabular-nums}.cost-totals dl{display:flex;flex-wrap:wrap;gap:8px 14px;margin:6px 0}.cost-totals dt{font-weight:750}.cost-totals dd{margin:0;color:var(--muted)}
+body.help-open>nav,body.help-open>.tools,body.help-open>main,body.help-open>.mobile-view-toggle,body.help-open>.footer{display:none!important}
+@media(max-width:650px){.tools:not(.filters-open)>#help-link{display:inline-flex;margin-left:auto;min-height:34px;font-size:12px}.tools.filters-open>#help-link{grid-column:1/-1}.help-view{padding:9px 12px 38px}.help-top{padding:9px 0 4px}.help-top h2{font-size:27px}.help-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:8px 0 15px}.help-grid{grid-template-columns:minmax(0,1fr)}.help-pane h3{font-size:24px}.help-pane .table-scroll table{min-width:580px}body.help-open{overflow-y:auto;height:auto;min-height:100dvh}.phrase-tools input,.phrase-tools select{font-size:16px}.help-view button{min-height:42px}}
+</style></head><body><header><div class="eyebrow">A winter journey · 2 travellers</div><div class="top"><div><h1>Chengdu & Xiling Snow Mountain</h1><div class="summary">Bản đồ Thành Đô · 24/12–01/01 · Chặng Bangkok đến 03/01 trong Hỗ trợ</div></div><div class="badge">34 map pins · 9 days</div></div></header><nav id="days" aria-label="Select day"></nav><div class="tools"><button id="mobile-filters" type="button" aria-expanded="false" aria-controls="search">☷ Filters & actions</button><button id="all">All places</button><input id="search" placeholder="Tìm tên Việt / English / 中文…" aria-label="Search places"><select id="category" aria-label="Category"><option value="">Every category</option></select><button id="fit">Fit route</button><a id="help-link" class="help-link" href="#help">Hỗ trợ</a><small>China local time · Suggested times, not reservations</small></div><button id="mobile-toggle" class="mobile-view-toggle" type="button" aria-controls="timeline" aria-pressed="false">View itinerary</button><main><aside id="timeline"></aside><section class="mapwrap"><div id="map" aria-label="Interactive trip map"></div><div class="mapnote"><span><b class="routekey">– –</b> Lines show visit order, not roads or rail tracks. Dashed-border pins are approximate.</span></div><div id="map-status" class="map-status" role="status">Loading street map…</div><article class="detail hidden" id="detail"></article></section></main><div class="footer">Prepared from your screenshots and linked references · Shop hours/prices need reconfirmation · Map tiles require internet</div><section id="help-view" class="help-view" hidden aria-labelledby="help-title">
+<div class="help-top"><a href="#map" class="help-link" id="back-map">‹ Về bản đồ</a><div class="eyebrow">Sổ tay chuyến đi</div><h2 id="help-title">Hỗ trợ</h2><p>Thành Đô · Tây Lĩnh · Bangkok</p></div>
+<div id="help-nav" class="help-nav" aria-label="Các mục hỗ trợ">
+<a href="#help/notes" data-help="notes">Lưu ý đặt chỗ</a><a href="#help/phrases" data-help="phrases">Tiếng Trung</a><a href="#help/backlog" data-help="backlog">Điểm dự phòng</a><a href="#help/costs" data-help="costs">Chi phí</a>
+</div>
+<section id="help-notes" class="help-pane">
+<h3>Lưu ý đặt chỗ & di chuyển</h3>
+<div class="help-grid">
+<article><h4>Chuyến bay</h4><ul><li><b>24/12 · 3U3904:</b> Tân Sơn Nhất (SGN) 09:00 → Thiên Phủ T1 (TFU) 13:35.</li><li><b>01/01 · 3U3935:</b> Thiên Phủ T1 15:05 → Suvarnabhumi (BKK) 17:20. Có mặt tại T1 khoảng 12:05.</li><li><b>03/01 · VN600:</b> Suvarnabhumi 11:20 → Tân Sơn Nhất 13:10. Mục tiêu tới BKK lúc 08:20; kiểm tra lại nhà ga và giờ trên vé.</li></ul><p class="count">Mỗi mốc dùng giờ địa phương; Trung Quốc sớm hơn Việt Nam và Thái Lan 1 giờ.</p></article>
+<article><h4>Khách sạn</h4><ul><li><b>24–27/12:</b> Chengdu City Huaguoshan Hotel / Hoa Quả Sơn, 3 đêm.</li><li><b>27–28/12:</b> Muxue Homestay / Mộ Tuyết, 1 đêm. Ngủ dưới chân núi.</li><li><b>28/12–01/01:</b> Moon Crescent / Trăng Non, 4 đêm. Đã có phòng đêm 28; kiểm tra giờ trả phòng do xác nhận hiển thị không rõ.</li><li><b>01–03/01:</b> K.V.Mansion, 2 đêm, 90 Sukhumvit Soi 81, gần BTS On Nut.</li></ul></article>
+<article><h4>Tây Lĩnh · xe, vé và vali</h4><p><b>27/12:</b> Đi xe thẳng tới Muxue, hoặc Chengdu West / ga Thành Đô Tây (成都西站) → Dayi / ga Đại Ấp (大邑站) rồi nối taxi. Kiểm tra 12306 từ 13/12 cho ngày 27 và 14/12 cho ngày 28, theo giờ ga mở bán.</p><p><b>28/12:</b> Hẹn xe sáng tới cổng sau khu trượt tuyết (后山), không phải Đại Phi Thủy. Trình tự: cáp Uyên Ương Trì → xe nội khu miễn phí → Ánh Tuyết → cáp Nhật Nguyệt Bình nếu trời quang. Mua vé khứ hồi Uyên Ương Trì đúng ngày; cáp Nhật Nguyệt Bình kiểm tra riêng.</p><p><b>Chiều về:</b> Gửi vali ở cổng chỉ khi đã xác nhận nhận vali lớn và giờ lấy. Nếu gửi tại Muxue, hẹn xe ghé lấy trước khi về Thành Đô. Xe 17:00 là mốc tham khảo, không phải vé đã mua; có thể dự phòng đi xe tới ga Đại Ấp rồi nối tàu đúng giờ.</p></article>
+<article><h4>Nhập cảnh & đi lại ở Bangkok</h4><p><b>Trung Quốc:</b> Chặng Việt Nam → Trung Quốc → Thái Lan phù hợp về cấu trúc tuyến quá cảnh, nhưng phải đáp ứng điều kiện hộ chiếu, vé đi tiếp và phạm vi được phép; quyết định cuối ở cửa khẩu. Tây Lĩnh nằm tại Đại Ấp, Thành Đô. <a class="link" href="https://en.nia.gov.cn/n147418/n147463/c183412/content.html?lang=en">Quy định NIA ↗</a> · <a class="link" href="https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply">Tờ khai nhập cảnh ↗</a></p><p><b>Thái Lan:</b> Khai <a class="link" href="https://tdac.immigration.go.th/arrival-card/">TDAC chính thức ↗</a> trước khi nhập cảnh, trong cửa sổ biểu mẫu cho phép. BKK → K.V.Mansion: xe thẳng tiện với vali; hoặc Airport Rail Link đến Phaya Thai rồi BTS Sukhumvit tới On Nut. Ngày 03/01 ưu tiên xe trực tiếp nếu có nhiều hành lý, kiểm tra giao thông trước giờ đi.</p></article>
+</div><details class="help-sources"><summary>Nguồn & mức xác nhận</summary><div id="sources"></div></details>
+</section>
+<section id="help-phrases" class="help-pane" hidden><h3>Tiếng Trung bỏ túi</h3><p>Lọc theo tình huống hoặc tìm bằng tiếng Trung, pinyin và tiếng Việt. Bấm <b>Chép</b> để dán câu tiếng Trung cho tài xế hoặc nhân viên.</p><div class="phrase-tools"><label>Tìm câu<input id="phrase-search" type="search" placeholder="Ví dụ: gửi hành lý"></label><label>Tình huống<select id="phrase-category"><option value="">Tất cả</option></select></label></div><p id="phrase-count" class="count" aria-live="polite"></p><div id="phrase-list" class="help-grid"></div><details class="help-sources"><summary>Từ vựng nhanh</summary><div id="word-list"></div></details></section>
+<section id="help-backlog" class="help-pane" hidden><h3>Điểm dự phòng</h3><p>Năm điểm chưa có trong lịch chính. Dùng để <b>thay</b> một buổi hoặc một điểm, không cần ghép thêm vào ngày đã kín.</p><div id="backlog-list" class="help-grid"></div></section>
+<section id="help-costs" class="help-pane" hidden><h3>Chi phí cho 2 người</h3><p>Đối chiếu vé và xác nhận đặt phòng ngày 09/12/2026. <b>Đã trả</b> chỉ gồm khoản có chứng từ; tổng giá đặt chỗ có thể còn phải thanh toán. Giữ nguyên tiền tệ gốc, không cộng các loại tiền với nhau.</p><div class="help-grid cost-totals"><article><h4>Đã trả theo chứng từ</h4><div id="paid-totals"></div></article><article><h4>Tổng giá vé & phòng đã đặt</h4><div id="booked-totals"></div></article></div><div id="cost-table" class="table-scroll" role="region" aria-label="Bảng chi phí" tabindex="0"></div><p class="count">Chưa gồm xe, cáp treo, chi phí ăn uống hay vui chơi chưa mua. Giá tham khảo trên thẻ địa điểm thường tính theo người; không tính vào “đã trả”. Không hiển thị mã đặt chỗ, dữ liệu thẻ hoặc chứng từ riêng.</p></section>
+</section><script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script><script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.1/leaflet-maplibre-gl.js"></script><script>
 const DATA={
   "places": [
     {
@@ -104,10 +126,13 @@ const DATA={
       "hours": "Outdoor streets; shops vary",
       "cost": "Town streets free; paid attractions extra",
       "duration": "3 hours",
-      "transport": "Metro 4 east to Xihe 西河, then taxi about 20–30 min. Bus 219/L024 is an alternative; confirm the current stop and service.",
+      "transport": "Metro 4 đến Xihe / Tây Hà (西河), sau đó DiDi khoảng 15–30 phút. Có thể đi buýt 219 tới Luodai Coach Station / Bến xe Lạc Đới (洛带客运中心) nếu tuyến và điểm đón còn hoạt động.",
       "note": "The ticket shown in your screenshot is for Jinlong Great Wall, not general town entry.",
       "precise": true,
-      "vi": "Cổ trấn Lạc Đới"
+      "vi": "Cổ trấn Lạc Đới",
+      "history": "Nhiều gia đình Khách Gia đến vùng này trong các đợt di dân vào Tứ Xuyên thời Minh–Thanh. Hội quán là nơi người cùng quê gặp gỡ, hỗ trợ nhau và giữ phong tục. Người từ Quảng Đông không nhất thiết nói tiếng Quảng Đông; nhiều gia đình ở đây nói tiếng Khách Gia.",
+      "nearby": "Hội quán Quảng Đông / Guangdong Guild Hall (广东会馆), hội quán Giang Tây (江西会馆) và Bảo tàng Khách Gia Tứ Xuyên / Sichuan Hakka Museum (四川客家博物馆).",
+      "source": "https://m.ccdi.gov.cn/content/c2/be/11534.html"
     },
     {
       "id": "wall",
@@ -121,10 +146,13 @@ const DATA={
       "hours": "Outdoor area; businesses vary",
       "cost": "Free outdoor area",
       "duration": "2 hours",
-      "transport": "Metro 8 to Dongjiao Memory 东郊记忆; walk into the cultural district.",
+      "transport": "Metro 8 tới Dongjiao Memory / Đông Giao Ký Ức (东郊记忆). Nếu đi từ tuyến 4, đổi sang tuyến 8 tại Shuangqiao Road / đường Song Kiều (双桥路).",
       "note": "Area pin for the district; use Amap for the wall inside the complex.",
       "precise": false,
-      "vi": "Khu văn hóa Đông Giao Ký Ức · Bức tường Thành Đô"
+      "vi": "Khu văn hóa Đông Giao Ký Ức · Bức tường Thành Đô",
+      "history": "Khu này từng là nhà máy đèn điện tử Hồng Quang, xây từ năm 1958. Các khối nhà gạch, ống khói và đường ray được giữ lại khi nhà máy chuyển thành khu văn hóa. Bức tường chữ Thành Đô là điểm chụp ảnh ngày nay.",
+      "nearby": "Dạo các sân xưởng cũ, xem triển lãm hoặc ghé quán cà phê; lịch sự kiện thay đổi.",
+      "source": "https://www.nda.gov.cn/sjj/swdt/mtsy/0728/20260728223014306347421_pc.html"
     },
     {
       "id": "kuanzhai",
@@ -141,7 +169,10 @@ const DATA={
       "transport": "Metro 4 to Kuanzhaixiangzi 宽窄巷子 or Metro 2 to Tonghuimen 通惠门.",
       "note": "Best late afternoon into evening. Shows and museums charge separately.",
       "precise": false,
-      "vi": "Hẻm Khoan Trách"
+      "vi": "Hẻm Khoan Trách",
+      "history": "Hẻm Khoan, Hẻm Trách và Hẻm Giếng gợi lại bố cục khu Thiếu Thành thời Thanh. Cụm phố được chỉnh trang và mở lại năm 2008; không phải mọi căn nhà đều còn nguyên trạng.",
+      "nearby": "Dạo ba hẻm, nhìn cổng và sân nhà; quán trà hoặc Xuyên kịch là lựa chọn thêm.",
+      "source": "https://www.jiangmen.gov.cn/gkmlpt/content/0/995/post_995352.html"
     },
     {
       "id": "jinli",
@@ -155,10 +186,13 @@ const DATA={
       "hours": "Outdoor streets; shops vary",
       "cost": "Free street",
       "duration": "1½ hours",
-      "transport": "Metro 3/5 to Gaoshengqiao 高升桥, then walk roughly 15–20 min or take a short taxi.",
+      "transport": "Metro 10 đến Wuhou Shrine (Jinli) / Vũ Hầu Từ (Cẩm Lý) (武侯祠〔锦里〕), lối A2. Dự phòng: Metro 3/5 đến Gaoshengqiao / Cao Thăng Kiều (高升桥), rồi đi bộ.",
       "note": "Aim for dusk; allow extra time for crowds.",
       "precise": false,
-      "vi": "Phố cổ Cẩm Lý"
+      "vi": "Phố cổ Cẩm Lý",
+      "history": "Phố Cẩm Lý hiện nay do Bảo tàng Vũ Hầu Từ phát triển và mở năm 2004; kiến trúc là phần tái hiện, không phải phố nguyên trạng thời Tam Quốc. Vũ Hầu Từ ngay cạnh là di tích tưởng niệm Lưu Bị và Gia Cát Lượng.",
+      "nearby": "Wuhou Shrine / Vũ Hầu Từ (武侯祠), hàng ăn vặt và đèn lồng lúc chạng vạng.",
+      "source": "https://www.cdjinli.com/about/intro/"
     },
     {
       "id": "dufu",
@@ -172,10 +206,13 @@ const DATA={
       "hours": "Screenshot: 09:00–18:00; reconfirm winter hours",
       "cost": "About ¥50",
       "duration": "2½ hours",
-      "transport": "Metro 4 to Caotang North Road 草堂北路, then walk 15–20 min or take a short taxi.",
+      "transport": "Ưu tiên Metro 13 đến Du Fu Thatched Cottage / Thảo đường Đỗ Phủ (杜甫草堂), lối C2 ra cổng bắc. Dự phòng: Metro 4 đến Caotang North Road / đường Thảo Đường Bắc (草堂北路), rồi đi bộ hoặc taxi.",
       "note": "Plan a morning visit; confirm last entry.",
       "precise": true,
-      "vi": "Thảo đường Đỗ Phủ"
+      "vi": "Thảo đường Đỗ Phủ",
+      "history": "Đỗ Phủ đến Thành Đô tránh loạn An Sử năm 759, dựng nhà tranh ven suối Hoán Hoa năm 760. Hơn 240 bài thơ được sáng tác trong thời gian ông ở đây. Nhà tranh và vườn hiện tại là khu tưởng niệm được phục dựng và bồi đắp về sau.",
+      "nearby": "Huanhuaxi Park / Công viên Hoán Hoa Khê (浣花溪公园), đường ven suối và vườn tre.",
+      "source": "https://www.cddfct.cn/go-c11.htm"
     },
     {
       "id": "donglin",
@@ -209,7 +246,10 @@ const DATA={
       "transport": "Metro 2 to Tonghuimen 通惠门, then walk to the ticketed entrance in Culture Park.",
       "note": "20:00 is a planning target, not a confirmed performance. Book ahead; arrive 30 min early.",
       "precise": false,
-      "vi": "Thục Phong Nhã Vận · Biểu diễn Xuyên kịch"
+      "vi": "Thục Phong Nhã Vận · Biểu diễn Xuyên kịch",
+      "history": "Xuyên kịch là di sản phi vật thể của vùng Tứ Xuyên–Trùng Khánh, kết hợp hát, nhạc gõ và diễn xuất. Biến diện và lăn đèn là những kỹ thuật nổi tiếng, không phải toàn bộ nghệ thuật.",
+      "nearby": "Culture Park / Công viên Văn hóa (文化公园) và Thanh Dương Cung (青羊宫) nếu ghé ban ngày.",
+      "source": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/sc/202410/t20241017_955759.html"
     },
     {
       "id": "milk",
@@ -328,7 +368,9 @@ const DATA={
       "transport": "Metro 8 Dongjiao Memory 东郊记忆; walk within the same district as the Chengdu Wall.",
       "note": "Optional paid dinner show. Reservation, seat tier, date and price must be confirmed. Outdoor dinner nearby is the fallback.",
       "precise": false,
-      "vi": "Thục Yến Phú · Tiệc tối kết hợp biểu diễn"
+      "vi": "Thục Yến Phú · Tiệc tối kết hợp biểu diễn",
+      "history": "Tiệc diễn đương đại lấy cảm hứng từ âm nhạc, vũ đạo cung đình và ẩm thực đất Thục; không phải phục dựng nguyên bản một yến tiệc cổ.",
+      "source": "https://www.nda.gov.cn/sjj/swdt/mtsy/0728/20260728222502620497251_pc.html"
     },
     {
       "id": "haitang",
@@ -359,10 +401,13 @@ const DATA={
       "hours": "Outdoor park listed as 24 hours",
       "cost": "Free outdoor park",
       "duration": "60–90 min",
-      "transport": "Metro 2 to Yingbin Avenue 迎宾大道, followed by a taxi or a longer walk. Pair with Chengdu Art Museum.",
+      "transport": "Metro 2 đến Yingbin Avenue / đại lộ Nghênh Tân (迎宾大道), lối D, đi bộ tới công viên. Kiểm tra đường tới đúng khu triển lãm nếu vào bảo tàng.",
       "note": "The park stays accessible independently of museum opening hours.",
       "precise": true,
-      "vi": "Công viên Nghệ thuật Thiên Phủ"
+      "vi": "Công viên Nghệ thuật Thiên Phủ",
+      "history": "Cụm kiến trúc văn hóa hiện đại gắn với Biennale Thành Đô 2021; mái khu A gợi hình cánh hoa phù dung.",
+      "nearby": "Dạo hồ và xem kiến trúc bên ngoài; đi vào bảo tàng nếu còn khung đặt chỗ.",
+      "source": "https://sc.people.com.cn/n2/2021/1027/c345167-34975754.html"
     },
     {
       "id": "shentang",
@@ -396,7 +441,10 @@ const DATA={
       "transport": "Metro 3/4 to Chengdu Second People’s Hospital 市二医院, then walk to the venue.",
       "note": "Alternative to Shufeng Yayun, not a second required opera show.",
       "precise": false,
-      "vi": "Đoàn Xuyên kịch Bách Gia Ban"
+      "vi": "Đoàn Xuyên kịch Bách Gia Ban",
+      "history": "Xuyên kịch là nghệ thuật sân khấu vùng Tứ Xuyên–Trùng Khánh, không chỉ có biến diện. Đây là phương án thay cho Thục Phong Nhã Vận, không cần xem cả hai.",
+      "nearby": "Hỏi rạp chương trình cụ thể trước khi mua vé.",
+      "source": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/sc/202410/t20241017_955759.html"
     },
     {
       "id": "yiyuan",
@@ -413,7 +461,9 @@ const DATA={
       "transport": "Metro 2 to Yingbin Avenue 迎宾大道, then taxi/walk to 金泉路8号.",
       "note": "",
       "precise": false,
-      "vi": "Bảo tàng vườn cảnh Dịch Viên"
+      "vi": "Bảo tàng vườn cảnh Dịch Viên",
+      "history": "Bảo tàng vườn tư nhân giới thiệu vườn cảnh và cây thế Tứ Xuyên. Đây là thiết kế tiếp nối truyền thống, không phải khu vườn cổ còn nguyên trạng.",
+      "source": "https://www.sceybwg.com/%E6%98%93%E5%9B%AD%E6%A6%82%E8%BF%B0"
     },
     {
       "id": "daqi",
@@ -461,7 +511,7 @@ const DATA={
       "hours": "10:00–21:00",
       "cost": "Shopping purchases extra",
       "duration": "60–90 min; CPI area up to 2 hours",
-      "transport": "Metro 1 to Hongshi Park 红石公园, then a short taxi to CPI岛W12A.",
+      "transport": "Metro 1 hướng Science City / Thành phố Khoa học (科学城) đến Hongshi Park / Công viên Hồng Thạch (红石公园), rồi taxi ngắn theo pin CPI岛W12A. Không chọn nhánh 五根松.",
       "note": "Broad CPI area pin. A separate southern excursion, not a central-city walk.",
       "precise": false,
       "vi": "jajainthemoment · Nhà trên cây Thành Đô"
@@ -495,10 +545,13 @@ const DATA={
       "hours": "Plan 10:00–17:00; verify dated hours; usually closed Mondays",
       "cost": "Check exhibition and reservation requirements",
       "duration": "1½–2 hours",
-      "transport": "Metro 2 to Yingbin Avenue 迎宾大道, then taxi to the museum; walk to Tianfu Art Park afterward.",
+      "transport": "Metro 2 đến Yingbin Avenue / đại lộ Nghênh Tân (迎宾大道), lối D, rồi đi bộ hoặc taxi ngắn nếu sảnh xa. Kiểm tra sảnh A/B theo tên triển lãm.",
       "note": "Reserve/check entry through the official 成都市美术馆 channel. Park pin and museum pin are separate.",
       "precise": false,
-      "vi": "Bảo tàng Mỹ thuật Thành Đô"
+      "vi": "Bảo tàng Mỹ thuật Thành Đô",
+      "history": "Các không gian triển lãm của Thành Đô được đưa vào sử dụng nhân dịp Biennale 2021. Khu A và B là các tòa khác nhau; xem tên triển lãm để vào đúng cửa.",
+      "nearby": "Nếu không đặt được vé hoặc triển lãm không hợp, dành thời gian cho Công viên Nghệ thuật Thiên Phủ.",
+      "source": "https://sc.people.com.cn/n2/2021/1027/c345167-34975754.html"
     },
     {
       "id": "towers",
@@ -515,7 +568,9 @@ const DATA={
       "transport": "Metro 1 to Financial City 金融城; walk to the public viewing area.",
       "note": "No New Year’s Eve countdown or special lighting is assumed.",
       "precise": true,
-      "vi": "Tháp đôi khu Tài chính Thành Đô"
+      "vi": "Tháp đôi khu Tài chính Thành Đô",
+      "history": "Mốc kiến trúc hiện đại của khu tài chính Giao Tử. Tên khu gợi đến giao tử, tiền giấy xuất hiện ở Thành Đô thời Bắc Tống; đó là lịch sử của tên gọi, không phải niên đại tòa tháp.",
+      "source": "https://jiaozi-museum.com/archive/show/20.html"
     },
     {
       "id": "h1",
@@ -527,7 +582,7 @@ const DATA={
       "lon": 104.065,
       "address": "人民南路一段122–124号",
       "hours": "Dec 24–27 • check-in 14:00; checkout by 14:00",
-      "cost": "Booked",
+      "cost": "924 CNY / 2 người, chưa xác minh đã trừ tiền.",
       "duration": "3 nights",
       "transport": "Metro 1/2 Tianfu Square 天府广场, then walk/taxi to the address.",
       "note": "Approximate hotel area. Use the booking’s address for the final entrance.",
@@ -543,11 +598,11 @@ const DATA={
       "lat": 30.68,
       "lon": 104.052,
       "address": "金牛区马家花园路3号",
-      "hours": "Dec 29–Jan 1 • check-in listed 10:30; confirm checkout",
-      "cost": "Booked",
-      "duration": "3 nights",
-      "transport": "Taxi from Chengdu East is simplest with luggage. For metro, ask Amap for the best station/exit to 马家花园路3号.",
-      "note": "Booking summary says “12:00 AM” checkout; verify directly rather than interpreting this as midnight. Approximate hotel area pin.",
+      "hours": "28/12–01/01 · 4 đêm; xác nhận giờ trả phòng trực tiếp với khách sạn.",
+      "cost": "991,48 CNY / 2 người; chính sách cọc 50%, chưa xác minh đã trừ tiền.",
+      "duration": "4 đêm",
+      "transport": "Từ Tây Lĩnh đi xe về thẳng Moon Crescent ở Thành Đô. Nếu đi xe khách, nối taxi từ điểm trả khách. Dùng tên và địa chỉ tiếng Trung khi gọi xe. Ga metro gần khu khách sạn: Huapaifang / Hoa Bài Phường (花牌坊), tuyến 5; kiểm tra lối ra trước khi đi bộ.",
+      "note": "Đặt phòng 28/12–01/01 thay cho đặt phòng 29/12–01/01 đã hủy. Không tính hai lần.",
       "precise": false,
       "vi": "Khách sạn Trăng Non (Moon Crescent)"
     },
@@ -560,11 +615,11 @@ const DATA={
       "lat": 30.312,
       "lon": 104.441,
       "address": "成都天府国际机场1号航站楼",
-      "hours": "Dec 24 arrival 13:35 China time • 3U3904",
-      "cost": "Flight booked",
+      "hours": "24/12 đến 13:35 · 3U3904; 01/01 cất cánh 15:05 · 3U3935 (giờ Trung Quốc).",
+      "cost": "Hai chặng Sichuan Airlines đã xuất vé; xem mục Hỗ trợ → Chi phí.",
       "duration": "Allow 1–2 hours for arrival formalities",
-      "transport": "Metro 18 to South Railway Station 火车南站; transfer to Metro 1 north to Tianfu Square 天府广场. Allow roughly 90–120 min from terminal to hotel after immigration.",
-      "note": "Departure SGN T2 at 09:00 Vietnam time. Return airport/time has not been supplied.",
+      "transport": "Metro 18 từ ga Tianfu Airport Terminals 1 & 2 / Sân bay Thiên Phủ T1–T2 (天府机场1号2号航站楼) đến South Railway Station / Ga Thành Đô Nam (火车南站), đổi Metro 1 vào trung tâm. Chiều đi sân bay làm ngược lại; kiểm tra tàu có dừng ở T1–T2.",
+      "note": "Chuyến quốc tế Sichuan Airlines dùng T1 ở Thiên Phủ. Kiểm tra lại nhà ga trên vé; không đi sân bay Song Lưu (CTU).",
       "precise": false,
       "vi": "Sân bay quốc tế Thiên Phủ Thành Đô · Nhà ga T1"
     },
@@ -624,7 +679,7 @@ const DATA={
       "vi": "Quảng trường Ánh Tuyết và khu trượt tuyết Tây Lĩnh",
       "history": "Khu trượt tuyết trên sườn sau của Tây Lĩnh được đầu tư phát triển từ năm 1997.",
       "nearby": "Yingxue Lake / hồ Ánh Tuyết (映雪湖), khu chơi tuyết và khu trượt ski; trò trượt phao có thể có tùy lịch vận hành. Ski chỉ khi đường trượt mở.",
-      "source": "https://www.xiling.cn/website/survey/disport"
+      "source": "https://www.xiling.cn/website/survey/dynamic/detail?id=368"
     },
     {
       "id": "xiling-riyueping",
@@ -683,7 +738,7 @@ const DATA={
           "time": "~17:00",
           "id": "h1",
           "what": "Check in and rest. Arrival timing is deliberately flexible.",
-          "leg": "Metro 18 → 火车南站 → Metro 1 to 天府广场; roughly 90–120 min after airport formalities."
+          "leg": "Metro 18 → South Railway Station / Ga Thành Đô Nam (火车南站) → Metro 1 đến Tianfu Square / Quảng trường Thiên Phủ (天府广场). Dự trù 90–120 phút từ sân bay sau khi làm thủ tục."
         },
         {
           "time": "18:00",
@@ -724,7 +779,7 @@ const DATA={
           "time": "14:30",
           "id": "jaja",
           "what": "Explore the tree-house shop and CPI area.",
-          "leg": "Reach Metro 1, travel south to 红石公园, then taxi; allow 75–100 min including transfers."
+          "leg": "Metro 1 hướng 科学城 tới Hongshi Park / Công viên Hồng Thạch (红石公园), rồi taxi; dự trù 75–100 phút cả chặng."
         },
         {
           "time": "17:30",
@@ -753,7 +808,7 @@ const DATA={
           "time": "09:30",
           "id": "luodai",
           "what": "Explore the town and have lunch. Leave around 12:30.",
-          "leg": "Leave hotel around 07:45–08:00: Metro 1 to 骡马市, Metro 4 to 西河, then taxi. Allow 90–120 min."
+          "leg": "Từ trung tâm: Metro 1 → Luomashi / La Mã Thị (骡马市) → Metro 4 tới Xihe / Tây Hà (西河) → taxi; dự trù 90–120 phút."
         },
         {
           "time": "14:30",
@@ -765,7 +820,7 @@ const DATA={
           "time": "15:45",
           "id": "wall",
           "what": "Explore the cultural district and find the Chengdu Wall.",
-          "leg": "Taxi roughly 20–35 min; metro alternative via Line 8."
+          "leg": "Từ Yushuang Road / đường Ngọc Song (玉双路): Metro 4 đến Shuangqiao Road / đường Song Kiều (双桥路), đổi Metro 8 đến Đông Giao Ký Ức; taxi cũng được."
         },
         {
           "time": "18:30",
@@ -785,7 +840,7 @@ const DATA={
           "time": "Buổi sáng",
           "id": "h1",
           "what": "Trả phòng Hoa Quả Sơn. Ưu tiên đi DiDi/xe riêng thẳng đến Muxue để khỏi đổi xe với vali.",
-          "leg": "Dự trù 2–2½ giờ. Tiết kiệm hơn: tàu ga Thành Đô Tây (成都西站) → ga Đại Ấp (大邑站), rồi taxi đã hẹn."
+          "leg": "Dự trù 2–2½ giờ. Tiết kiệm hơn: tàu ga Thành Đô Tây (成都西站) → ga Đại Ấp (大邑站), rồi taxi đã hẹn. Tàu 12306 mở bán trước tối đa 15 ngày tính cả ngày chạy: kiểm tra từ 13/12, theo giờ mở bán của ga."
         },
         {
           "time": "Sau 14:00",
@@ -814,6 +869,12 @@ const DATA={
           "leg": "Khung giờ dự trù, không phải giờ mở cửa. Chừa thời gian xếp hàng."
         },
         {
+          "time": "Sau cáp treo dưới",
+          "id": "xiling-yingxue",
+          "what": "Từ ga trên Uyên Ương Trì đi xe trung chuyển miễn phí tới quảng trường Ánh Tuyết.",
+          "leg": "Tại Ánh Tuyết, quyết định lên Nhật Nguyệt Bình hay chơi ở đây tùy gió, sương và lịch cáp."
+        },
+        {
           "time": "Buổi sáng · nếu trời quang",
           "id": "xiling-riyueping",
           "what": "Từ Ánh Tuyết đi cáp ngắm cảnh lên Nhật Nguyệt Bình trước. Đi thêm Âm Dương Giới chỉ nếu đường mở, khô ráo và còn dư giờ.",
@@ -830,6 +891,12 @@ const DATA={
           "id": "xiling-gate",
           "what": "Xuống bằng xe trung chuyển và cáp Uyên Ương Trì, lấy hành lý. Ưu tiên xe đặt trước về Thành Đô; ghé Muxue nếu gửi vali ở đó.",
           "leg": "Nếu vali đã ở cổng, có thể chọn xe khách một chiều khoảng 17:00 chỉ khi xác nhận vé ngày 28/12. Dự phòng xe tới ga Đại Ấp + tàu nếu nối chuyến kịp."
+        },
+        {
+          "time": "Buổi tối",
+          "id": "h3",
+          "what": "Về Moon Crescent và nhận phòng; đặt phòng đã bắt đầu từ đêm 28/12.",
+          "leg": "Xe riêng có thể trả thẳng ở khách sạn; nếu đi xe khách hoặc tàu, nối taxi."
         }
       ],
       "optional": []
@@ -837,13 +904,13 @@ const DATA={
     {
       "id": "29",
       "label": "29 Dec · Chengdu",
-      "subtitle": "Flexible city day → Moon Crescent → Kuanzhai evening",
+      "subtitle": "Ở sẵn Moon Crescent → ngày linh hoạt → dạo Hẻm Khoan Trách",
       "stops": [
         {
-          "time": "15:30–17:00",
+          "time": "Buổi chiều",
           "id": "h3",
-          "what": "Check in at Moon Crescent and rest.",
-          "leg": "Check out from your separate Dec 28 stay; transfer to Moon Crescent once check-in opens."
+          "what": "Nghỉ tại Moon Crescent. Hôm nay không cần đổi khách sạn.",
+          "leg": ""
         },
         {
           "time": "Evening",
@@ -866,7 +933,7 @@ const DATA={
           "time": "09:00",
           "id": "dufu",
           "what": "Visit the gardens and museum.",
-          "leg": "Metro 4 to 草堂北路 + walk/taxi, or taxi from hotel; allow 35–55 min."
+          "leg": "Metro 13 đến Du Fu Thatched Cottage / Thảo đường Đỗ Phủ (杜甫草堂), lối C2; hoặc đi taxi từ khách sạn."
         },
         {
           "time": "12:15",
@@ -884,7 +951,7 @@ const DATA={
           "time": "16:00",
           "id": "jinli",
           "what": "Explore as the lanterns come on; early dinner nearby.",
-          "leg": "Taxi roughly 20–35 min. Leave around 18:30–19:00."
+          "leg": "Metro 10, ga Wuhou Shrine (Jinli) / Vũ Hầu Từ (Cẩm Lý) (武侯祠〔锦里〕), lối A2; hoặc taxi. Rời khoảng 18:30–19:00 để kịp buổi diễn nếu đã đặt."
         },
         {
           "time": "19:30",
@@ -940,20 +1007,20 @@ const DATA={
     },
     {
       "id": "01",
-      "label": "1 Jan · Departure TBD",
-      "subtitle": "No return flight or airport supplied",
+      "label": "1 Jan · Thành Đô → Bangkok",
+      "subtitle": "Moon Crescent → Thiên Phủ T1 → Bangkok · giờ bay theo địa phương",
       "stops": [
         {
-          "time": "To confirm",
           "id": "h3",
-          "what": "Confirm checkout time and your departure airport/time before adding activities.",
-          "leg": ""
+          "time": "10:00–10:30 · giờ gợi ý",
+          "what": "Trả phòng và đi sân bay Thiên Phủ. Mục tiêu có mặt ở T1 trước 12:05.",
+          "leg": "DiDi thẳng nếu có nhiều vali; kiểm tra thời gian xe trực tiếp. Đi metro: nối tới ga Thành Đô Nam rồi Metro 18 tới nhà ga T1–T2."
         },
         {
-          "time": "If TFU",
           "id": "tfu",
-          "what": "For an international flight, plan to leave central Chengdu about 5 hours before departure, then refine once the flight is known.",
-          "leg": "Metro 1 south to 火车南站 → Metro 18 to TFU. This is conditional: do not use it for Shuangliu (CTU)."
+          "time": "15:05 TQ → 17:20 Thái Lan",
+          "what": "3U3935: Chengdu Tianfu (TFU) → Bangkok Suvarnabhumi (BKK).",
+          "leg": "Sau khi đến BKK, đi xe thẳng đến K.V.Mansion hoặc Airport Rail Link tới Phaya Thai rồi BTS hướng Kheha đến On Nut (อ่อนนุช) và nối đi bộ/taxi tùy hành lý."
         }
       ],
       "optional": []
@@ -1001,11 +1068,6 @@ const DATA={
       "https://en.nia.gov.cn/n147418/n147468/c217849/content.html"
     ],
     [
-      "China 240-hour visa-free transit: permitted areas",
-      "Chengdu is listed; Xiling is in Dayi County, Chengdu.",
-      "https://en.hainan.gov.cn/englishsite/Visa/202506/f24eef61de5945e799e89ec21e280788.shtml?ddtab=true"
-    ],
-    [
       "Muxue Homestay · Trip.com",
       "Địa chỉ, giờ nhận/trả phòng, hỗ trợ gọi xe.",
       "https://www.trip.com/hotels/dayi-hotel-detail-130332304/muxue-homestay/"
@@ -1024,6 +1086,345 @@ const DATA={
       "Tứ Xuyên Online · thác Tiểu Phi Thủy",
       "Câu chuyện phục hồi thác ở khu Sa Bình.",
       "https://sichuan.scol.com.cn/ggxw/202409/82608464.html"
+    ],
+    [
+      "Cục Quản lý Xuất nhập cảnh Trung Quốc",
+      "Điều kiện, cảng và phạm vi quá cảnh; quyết định cuối tại cửa khẩu.",
+      "https://en.nia.gov.cn/n147418/n147463/c183412/content.html?lang=en"
+    ],
+    [
+      "Sichuan Airlines · lịch bay",
+      "Đối chiếu hai chặng thứ nhất và thứ hai.",
+      "https://flights.sichuanair.com/flight-schedule/1.html"
+    ],
+    [
+      "Chengdu Metro · Amap",
+      "Sơ đồ tuyến; kiểm tra đường đi trực tiếp với thời gian cụ thể.",
+      "https://www.amap.com/ssr/subway/chengdu-5101"
+    ],
+    [
+      "Thảo đường Đỗ Phủ · đường đi",
+      "Cổng bắc, metro 13 lối C2.",
+      "https://www.cddfct.cn/go-a2322.htm"
+    ],
+    [
+      "Vũ Hầu Từ · đường đi",
+      "Metro 10 lối A2; các lối vào di tích.",
+      "https://www.wuhouci.net.cn/jtzy"
+    ],
+    [
+      "Lạc Đới · đường đi",
+      "Từ ga Tây Hà, nối đi Lạc Đới; kiểm tra tuyến 219.",
+      "https://www.ldjlcc.com/navigation/7.html"
+    ],
+    [
+      "12306 · quy tắc mở bán",
+      "Cửa sổ 15 ngày, theo giờ của ga.",
+      "https://help.12306.cn/cms/answer/h5/001531826595438842083440b580b2e0"
+    ],
+    [
+      "Chứng từ đặt chỗ",
+      "Bảng chi phí đối chiếu vé điện tử và xác nhận khách sạn. Không đăng chứng từ, tên khách, mã đặt chỗ hoặc dữ liệu thẻ.",
+      ""
+    ],
+    [
+      "Airport Rail Link · Thái Lan",
+      "Suvarnabhumi nối BTS tại Phaya Thai.",
+      "https://thailand.go.th/public/visit-thailand-detail/001_01_107-2"
+    ]
+  ],
+  "backlog": [
+    [
+      "Phố Vọng Bình & hẻm Hương Hương",
+      "Wangping Street & Xiangxiang Lane",
+      "望平街／香香巷",
+      "Wàngpíng Jiē / Xiāngxiāng Xiàng",
+      "Tối 26/12 · đổi cho tiệc diễn nếu không đặt",
+      "Dạo bờ sông Cẩm Giang, chụp đèn tối và ăn món vặt. Đây là khu dân cư chỉnh trang ven sông, không phải phố cổ nguyên trạng.",
+      "Metro 4 đường Ngọc Song (玉双路), rồi đi bộ hoặc taxi. Từ Đông Giao Ký Ức đi DiDi tiện hơn.",
+      "https://sc.people.com.cn/GB/n2/2020/0113/c345167-33710820.html"
+    ],
+    [
+      "Đền Vọng Tùng",
+      "Wangcong Temple",
+      "望丛祠",
+      "Wàngcóng Cí",
+      "Nửa ngày 31/12 · thay vườn Dịch Viên",
+      "Đền tưởng niệm hai vị vua trong truyền thuyết Thục cổ. Có vườn và hồ, hợp đi chậm và chụp ảnh.",
+      "Metro 6 tới Wangcong Temple / Đền Vọng Tùng (望丛祠), rồi đi bộ.",
+      "https://www.hc.gov.cn/zjhc/yxgf/dyhc/202504/t20250430_14576247.html"
+    ],
+    [
+      "Cổ trấn Tân Trường, Đại Ấp",
+      "Xinchang Ancient Town, Dayi",
+      "大邑新场古镇",
+      "Dàyì Xīnchǎng Gǔzhèn",
+      "27/12 · chỉ ghé nếu đi xe riêng và còn sáng",
+      "Điểm buôn bán cũ trên tuyến trà, có nhà kiểu Tứ Xuyên và kênh nhỏ; thử 肥肠血旺 nếu ăn được lòng và huyết cay.",
+      "Hẹn tài xế ghé khi đi Muxue, thay cho một phần buổi dạo thị trấn. Không ghép vào ngày lên núi.",
+      "https://www.jianzhuyichan.com/Pages/ProjectDetails.aspx?id=134"
+    ],
+    [
+      "Làng gốm Minh Nguyệt",
+      "Mingyue International Ceramics Village",
+      "明月国际陶艺村",
+      "Míngyuè Guójì Táoyì Cūn",
+      "29/12 · thay bằng một chuyến cả ngày",
+      "Đồi trà, rặng tre và xưởng gốm. Kiểm tra xưởng nào tiếp khách nếu muốn tự làm gốm.",
+      "Xe riêng khứ hồi tới huyện Bồ Giang là dễ nhất. Nếu đi tàu, kiểm tra 12306 và đặt trước xe cho cả hai đầu.",
+      "https://zhuanti.mct.gov.cn/dhxlsfn2022/sichuan/detail/2650.html"
+    ],
+    [
+      "Quán trà cổ Quan Âm Các",
+      "Guanyinge Old Teahouse",
+      "彭镇观音阁老茶馆",
+      "Péngzhèn Guānyīngé Lǎo Cháguǎn",
+      "Nửa ngày 29/12 · ưu tiên nếu thích chụp ảnh và uống trà",
+      "Quán trà lâu năm ở Bành Trấn; không gian có bếp lò và ghế tre, hợp ngồi một lúc thay vì ghé chụp rồi đi.",
+      "Metro 3 tới Đông Thăng (东升), nối DiDi theo tên tiếng Trung.",
+      "https://news.swjtu.edu.cn/info/1012/74325.htm"
+    ]
+  ],
+  "costs": [
+    [
+      "Máy bay",
+      "24/12 · SGN → TFU · 3U3904",
+      276,
+      "USD",
+      276,
+      "Đã trả · 2 vé: 138 USD/người."
+    ],
+    [
+      "Máy bay",
+      "01/01 · TFU → BKK · 3U3935",
+      480.6,
+      "USD",
+      480.6,
+      "Đã trả · 2 vé: 240,30 USD/người."
+    ],
+    [
+      "Máy bay",
+      "03/01 · BKK → SGN · VN600",
+      8994000,
+      "VND",
+      8994000,
+      "Đã trả · 2 vé: 4.497.000₫/người."
+    ],
+    [
+      "Khách sạn",
+      "24–27/12 · Hoa Quả Sơn, 3 đêm",
+      924,
+      "CNY",
+      null,
+      "Đã đặt; chưa thấy xác nhận thu tiền."
+    ],
+    [
+      "Khách sạn",
+      "27–28/12 · Muxue, 1 đêm",
+      98.7,
+      "USD",
+      98.7,
+      "Đã trả trực tuyến; xác nhận sau khi đổi sang đúng ngày 27/12."
+    ],
+    [
+      "Khách sạn",
+      "28/12–01/01 · Moon Crescent, 4 đêm",
+      991.48,
+      "CNY",
+      null,
+      "Điều khoản thu trước 50% (495,74 CNY); chưa có bằng chứng đã thu. Đặt phòng cũ đã hủy."
+    ],
+    [
+      "Khách sạn",
+      "01–03/01 · K.V.Mansion, 2 đêm",
+      2631.6,
+      "THB",
+      0,
+      "Chưa trả theo xác nhận đặt phòng; chưa thấy biên nhận mới."
+    ]
+  ],
+  "phrases": [
+    [
+      "Đi đường",
+      "地铁站怎么走？",
+      "Dìtiězhàn zěnme zǒu?",
+      "Đi đến ga metro thế nào?"
+    ],
+    [
+      "Đi đường",
+      "我在哪一站换乘？",
+      "Wǒ zài nǎ yí zhàn huànchéng?",
+      "Tôi đổi tuyến ở ga nào?"
+    ],
+    [
+      "Đi đường",
+      "请带我们去这个地址。",
+      "Qǐng dài wǒmen qù zhège dìzhǐ.",
+      "Làm ơn đưa chúng tôi đến địa chỉ này."
+    ],
+    [
+      "Đi đường",
+      "我们要去后山滑雪场游客中心，不去大飞水。",
+      "Wǒmen yào qù hòushān huáxuěchǎng yóukè zhōngxīn, bú qù Dàfēishuǐ.",
+      "Chúng tôi đến trung tâm đón khách cổng sau khu trượt tuyết, không đi Đại Phi Thủy."
+    ],
+    [
+      "Đi đường",
+      "可以在这里下车吗？",
+      "Kěyǐ zài zhèlǐ xià chē ma?",
+      "Cho tôi xuống xe ở đây được không?"
+    ],
+    [
+      "Khách sạn",
+      "你好，我们有预订。这是我们的护照。",
+      "Nǐ hǎo, wǒmen yǒu yùdìng. Zhè shì wǒmen de hùzhào.",
+      "Xin chào, chúng tôi có đặt phòng. Đây là hộ chiếu của chúng tôi."
+    ],
+    [
+      "Khách sạn",
+      "退房后可以寄存行李吗？",
+      "Tuìfáng hòu kěyǐ jìcún xíngli ma?",
+      "Sau khi trả phòng có gửi hành lý được không?"
+    ],
+    [
+      "Khách sạn",
+      "可以帮我们约明天早上八点的车吗？",
+      "Kěyǐ bāng wǒmen yuē míngtiān zǎoshang bā diǎn de chē ma?",
+      "Bạn đặt giúp chúng tôi xe lúc 8 giờ sáng mai được không?"
+    ],
+    [
+      "Khách sạn",
+      "请问，这笔费用已经扣款了吗？",
+      "Qǐngwèn, zhè bǐ fèiyòng yǐjīng kòukuǎn le ma?",
+      "Cho hỏi khoản này đã được trừ tiền chưa?"
+    ],
+    [
+      "Tây Lĩnh",
+      "请给我们两张鸳鸯池索道往返票。",
+      "Qǐng gěi wǒmen liǎng zhāng Yuānyāngchí suǒdào wǎngfǎn piào.",
+      "Cho chúng tôi hai vé khứ hồi cáp treo Uyên Ương Trì."
+    ],
+    [
+      "Tây Lĩnh",
+      "日月坪索道今天开放吗？",
+      "Rìyuèpíng suǒdào jīntiān kāifàng ma?",
+      "Hôm nay cáp treo Nhật Nguyệt Bình có mở không?"
+    ],
+    [
+      "Tây Lĩnh",
+      "最后一班下山索道是几点？",
+      "Zuìhòu yì bān xiàshān suǒdào shì jǐ diǎn?",
+      "Chuyến cáp treo xuống núi cuối lúc mấy giờ?"
+    ],
+    [
+      "Tây Lĩnh",
+      "回成都的车在哪里上车？",
+      "Huí Chéngdū de chē zài nǎlǐ shàngchē?",
+      "Xe về Thành Đô đón ở đâu?"
+    ],
+    [
+      "Tây Lĩnh",
+      "这里能寄存两个行李箱吗？",
+      "Zhèlǐ néng jìcún liǎng ge xínglixiāng ma?",
+      "Ở đây gửi được hai vali không?"
+    ],
+    [
+      "Ăn uống",
+      "我们两位。",
+      "Wǒmen liǎng wèi.",
+      "Chúng tôi có hai người."
+    ],
+    [
+      "Ăn uống",
+      "请少放辣椒，不要放花椒。",
+      "Qǐng shǎo fàng làjiāo, bú yào fàng huājiāo.",
+      "Cho ít ớt và đừng cho hoa tiêu."
+    ],
+    [
+      "Ăn uống",
+      "一共多少钱？可以扫码支付吗？",
+      "Yígòng duōshao qián? Kěyǐ sǎomǎ zhīfù ma?",
+      "Tổng bao nhiêu? Có thể quét mã thanh toán không?"
+    ],
+    [
+      "Sân bay",
+      "请问，国际出发在几号航站楼？",
+      "Qǐngwèn, guójì chūfā zài jǐ hào hángzhànlóu?",
+      "Cho hỏi khu khởi hành quốc tế ở nhà ga số mấy?"
+    ],
+    [
+      "Sân bay",
+      "我们在中国过境，下一站是曼谷。",
+      "Wǒmen zài Zhōngguó guòjìng, xià yí zhàn shì Màngǔ.",
+      "Chúng tôi quá cảnh ở Trung Quốc, điểm tiếp theo là Bangkok."
+    ],
+    [
+      "Khẩn cấp",
+      "请帮我叫救护车。",
+      "Qǐng bāng wǒ jiào jiùhùchē.",
+      "Xin giúp tôi gọi xe cấp cứu."
+    ]
+  ],
+  "words": [
+    [
+      "地铁站",
+      "dìtiězhàn",
+      "ga metro"
+    ],
+    [
+      "换乘",
+      "huànchéng",
+      "đổi tuyến"
+    ],
+    [
+      "出口",
+      "chūkǒu",
+      "lối ra"
+    ],
+    [
+      "护照",
+      "hùzhào",
+      "hộ chiếu"
+    ],
+    [
+      "预订",
+      "yùdìng",
+      "đặt trước"
+    ],
+    [
+      "退房",
+      "tuìfáng",
+      "trả phòng"
+    ],
+    [
+      "行李寄存",
+      "xíngli jìcún",
+      "gửi hành lý"
+    ],
+    [
+      "游客中心",
+      "yóukè zhōngxīn",
+      "trung tâm đón khách"
+    ],
+    [
+      "索道",
+      "suǒdào",
+      "cáp treo"
+    ],
+    [
+      "往返票",
+      "wǎngfǎn piào",
+      "vé khứ hồi"
+    ],
+    [
+      "摆渡车",
+      "bǎidùchē",
+      "xe trung chuyển"
+    ],
+    [
+      "末班车",
+      "mòbānchē",
+      "chuyến xe cuối"
     ]
   ]
 };
@@ -1059,5 +1460,37 @@ const mobileFilters=document.getElementById('mobile-filters');
 mobileFilters.onclick=()=>{const open=document.querySelector('.tools').classList.toggle('filters-open');mobileFilters.setAttribute('aria-expanded',String(open));mobileFilters.textContent=open?'✕ Close filters':'☷ Filters & actions';};
 
 document.querySelectorAll('#days button').forEach(b=>b.addEventListener('click',()=>{if(matchMedia('(max-width:650px)').matches)setMobileList(true)}));
-document.getElementById('all').onclick=()=>{showAll=true;render();if(matchMedia('(max-width:650px)').matches)setMobileList(true)};document.getElementById('fit').onclick=fit;document.getElementById('search').oninput=()=>{showAll=true;render()};document.getElementById('category').onchange=()=>{showAll=true;render()};document.getElementById('info').onclick=()=>document.getElementById('notes').showModal();document.getElementById('sources').innerHTML=DATA.sources.map(s=>`<p><b>${s[2]?`<a class="link" target="_blank" rel="noopener" href="${esc(s[2])}">${esc(s[0])} ↗</a>`:esc(s[0])}</b><br>${esc(s[1])}</p>`).join('');render();
+document.getElementById('all').onclick=()=>{showAll=true;render();if(matchMedia('(max-width:650px)').matches)setMobileList(true)};document.getElementById('fit').onclick=fit;document.getElementById('search').oninput=()=>{showAll=true;render()};document.getElementById('category').onchange=()=>{showAll=true;render()};document.getElementById('sources').innerHTML=DATA.sources.map(s=>`<p><b>${s[2]?`<a class="link" target="_blank" rel="noopener" href="${esc(s[2])}">${esc(s[0])} ↗</a>`:esc(s[0])}</b><br>${esc(s[1])}</p>`).join('');render();
+
+const support=document.getElementById('help-view'), panels=['notes','phrases','backlog','costs'];
+function showHelpFromUrl(){
+ const a=location.hash.match(/^#help(?:\/(notes|phrases|backlog|costs))?$/);
+ const open=Boolean(a), wasOpen=!support.hidden, panel=a?.[1]||'notes';
+ support.hidden=!open; document.body.classList.toggle('help-open',open);
+ document.querySelectorAll('[data-help]').forEach(link=>{if(open&&link.dataset.help===panel)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')});
+ panels.forEach(id=>document.getElementById('help-'+id).hidden=!open||panel!==id);
+ if(open && (!wasOpen||location.hash!=='#help'))window.scrollTo(0,0);
+ if(!open&&wasOpen&&map)setTimeout(()=>{map.invalidateSize()},80);
+}
+window.addEventListener('hashchange',showHelpFromUrl);
+document.getElementById('back-map').addEventListener('click',e=>{e.preventDefault();history.pushState(null,'',location.pathname+location.search);showHelpFromUrl();document.getElementById('help-link').focus()});
+const phraseQuery=document.getElementById('phrase-search'), phraseCategory=document.getElementById('phrase-category'), phraseList=document.getElementById('phrase-list');
+for(const group of new Set(DATA.phrases.map(p=>p[0]))){const o=document.createElement('option');o.value=group;o.textContent=group;phraseCategory.append(o)}
+function renderPhrases(){
+ const q=normalizeSearch(phraseQuery.value).trim(),group=phraseCategory.value;
+ const hits=DATA.phrases.filter(p=>(!group||p[0]===group)&&normalizeSearch(p.join(' ')).includes(q));
+ document.getElementById('phrase-count').textContent=hits.length+' câu';
+ phraseList.innerHTML=hits.length?hits.map(([cat,zh,py,vi])=>`<article><div class="eyebrow">${esc(cat)}</div><div class="phrase-zh" lang="zh-Hans">${esc(zh)}</div><div class="pinyin">${esc(py)}</div><p>${esc(vi)}</p><button type="button" data-copy="${esc(zh)}" aria-label="Chép câu tiếng Trung">Chép</button></article>`).join(''):'<p>Không thấy câu phù hợp.</p>';
+}
+phraseList.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Đã chép';setTimeout(()=>b.textContent='Chép',1700)}catch{prompt('Chép câu này:',b.dataset.copy)}});
+phraseQuery.addEventListener('input',renderPhrases);phraseCategory.addEventListener('change',renderPhrases);renderPhrases();
+document.getElementById('word-list').innerHTML='<table><thead><tr><th>Tiếng Trung</th><th>Pinyin</th><th>Tiếng Việt</th></tr></thead><tbody>'+DATA.words.map(w=>'<tr>'+w.map((t,i)=>'<td'+(i===0?' lang="zh-Hans"':'')+'>'+esc(t)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+document.getElementById('backlog-list').innerHTML=DATA.backlog.map(([vi,en,zh,py,when,why,how,source])=>`<article><div class="eyebrow">${esc(when)}</div><h4>${esc(vi)}</h4><div>${esc(en)}</div><div class="zh" lang="zh-Hans">${esc(zh)}</div><div class="pinyin">${esc(py)}</div><p>${esc(why)}</p><p><b>Đi thế nào:</b> ${esc(how)}</p><a class="link" href="${esc(amap({zh,address:''}))}" target="_blank" rel="noopener">Tìm trên Amap ↗</a> · <a class="link" href="${esc(source)}" target="_blank" rel="noopener">Nguồn ↗</a></article>`).join('');
+const currencyLabel={USD:'USD',VND:'₫',CNY:'CNY',THB:'THB'};
+function money(n,c){return n===null?'—':new Intl.NumberFormat('vi-VN',{minimumFractionDigits:c==='VND'?0:2,maximumFractionDigits:c==='VND'?0:2}).format(n)+' '+currencyLabel[c];}
+function sumCosts(onlyPaid){const result={};for(const [, ,total,cur,paid] of DATA.costs){const amount=onlyPaid?paid:total;if(amount===null||(onlyPaid&&amount===0))continue;result[cur]=(result[cur]||0)+amount}return result;}
+function showTotals(id,counts){document.getElementById(id).innerHTML='<dl>'+Object.entries(counts).map(([cur,n])=>'<dt class="money">'+esc(money(n,cur))+'</dt>').join('')+'</dl>';}
+showTotals('paid-totals',sumCosts(true));showTotals('booked-totals',sumCosts(false));
+document.getElementById('cost-table').innerHTML='<table><thead><tr><th scope="col">Hạng mục</th><th scope="col">Tổng đặt</th><th scope="col">Đã trả</th><th scope="col">Tình trạng</th></tr></thead><tbody>'+DATA.costs.map(([type,name,total,cur,paid,status])=>`<tr><td><b>${esc(name)}</b><br><small>${esc(type)}</small></td><td class="money">${esc(money(total,cur))}</td><td class="money">${esc(money(paid,cur))}</td><td>${esc(status)}</td></tr>`).join('')+'</tbody></table>';
+showHelpFromUrl();
 </script></body></html>
