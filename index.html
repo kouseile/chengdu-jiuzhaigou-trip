@@ -77,6 +77,7 @@
 .help-view{max-width:1080px;margin:auto;padding:22px 24px 45px}.help-top{position:relative;padding:14px 0 8px}.help-top .help-link{float:right}.help-top h2{font-size:35px;margin:4px 0}.help-top p{margin:4px 0;color:var(--muted)}.help-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:10px 0 20px}.help-nav a{text-align:center;color:var(--green);background:#fffdf7;border:1px solid var(--line);border-radius:8px;padding:9px 7px;text-decoration:none;font-weight:650}.help-nav a[aria-current]{color:#fff;background:var(--green);border-color:var(--green)}.help-pane h3{font:normal 26px Georgia}.help-pane p{margin:7px 0 12px}.help-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.help-grid article{border:1px solid var(--line);border-radius:9px;padding:13px 15px;background:#fffdf7}.help-grid h4{margin:0 0 6px;font-size:16px}.help-grid ul{padding-left:18px;margin:8px 0}.help-grid li{margin:4px 0}.help-grid .eyebrow{letter-spacing:.8px}.help-grid .phrase-zh{font-size:16px;font-weight:650;line-height:1.6}.phrase-tools{display:flex;gap:10px;flex-wrap:wrap}.phrase-tools label{display:grid;gap:3px;color:var(--muted)}.phrase-tools input,.phrase-tools select{padding:8px;border:1px solid var(--line);border-radius:7px;max-width:100%;min-height:42px;font:inherit;background:white}.phrase-tools label:first-child{flex:1 0 180px}.help-sources{margin:14px 0;border:1px solid var(--line);background:#fffef9;border-radius:8px;padding:12px}.help-sources summary{cursor:pointer;font-weight:700}.table-scroll{overflow-x:auto;margin:14px 0 0;max-width:100%}.help-pane table{border-collapse:collapse;width:100%;background:#fffdf7;text-align:left}.help-pane th,.help-pane td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}.help-pane th{background:#eaf0e8}.money{white-space:nowrap;font-variant-numeric:tabular-nums}.cost-totals dl{display:flex;flex-wrap:wrap;gap:8px 14px;margin:6px 0}.cost-totals dt{font-weight:750}.cost-totals dd{margin:0;color:var(--muted)}
 body.help-open>nav,body.help-open>.tools,body.help-open>main,body.help-open>.mobile-view-toggle,body.help-open>.footer{display:none!important}
 @media(max-width:650px){.tools:not(.filters-open)>#help-link{display:inline-flex;margin-left:auto;min-height:34px;font-size:12px}.tools.filters-open>#help-link{grid-column:1/-1}.help-view{padding:9px 12px 38px}.help-top{padding:9px 0 4px}.help-top h2{font-size:27px}.help-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:8px 0 15px}.help-grid{grid-template-columns:minmax(0,1fr)}.help-pane h3{font-size:24px}.help-pane .table-scroll table{min-width:580px}body.help-open{overflow-y:auto;height:auto;min-height:100dvh}.phrase-tools input,.phrase-tools select{font-size:16px}.help-view button{min-height:42px}}
+.phrase-categories{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.phrase-categories button{border-radius:999px;font-size:13px;padding:7px 11px}.phrase-categories button[aria-pressed="true"]{background:var(--green);color:white;border-color:var(--green)}.phrase-categories button:focus-visible{outline:2px solid var(--green);outline-offset:2px}.phrase-group{margin:14px 0 22px}.phrase-group h4{font-size:16px;margin:0 0 7px}.phrase-grid article{display:grid;align-content:start;justify-items:start}.phrase-grid article p{margin:0 0 5px}.phrase-grid article .pinyin{margin:3px 0 8px}.phrase-grid article button{margin-top:3px}.phrase-grid .phrase-zh{margin-top:3px}
 </style></head><body><header><div class="eyebrow">A winter journey · 2 travellers</div><div class="top"><div><h1>Chengdu & Xiling Snow Mountain</h1><div class="summary">Bản đồ Thành Đô · 24/12–01/01 · Chặng Bangkok đến 03/01 trong Hỗ trợ</div></div><div class="badge">34 map pins · 9 days</div></div></header><nav id="days" aria-label="Select day"></nav><div class="tools"><button id="mobile-filters" type="button" aria-expanded="false" aria-controls="search">☷ Filters & actions</button><button id="all">All places</button><input id="search" placeholder="Tìm tên Việt / English / 中文…" aria-label="Search places"><select id="category" aria-label="Category"><option value="">Every category</option></select><button id="fit">Fit route</button><a id="help-link" class="help-link" href="#help">Hỗ trợ</a><small>China local time · Suggested times, not reservations</small></div><button id="mobile-toggle" class="mobile-view-toggle" type="button" aria-controls="timeline" aria-pressed="false">View itinerary</button><main><aside id="timeline"></aside><section class="mapwrap"><div id="map" aria-label="Interactive trip map"></div><div class="mapnote"><span><b class="routekey">– –</b> Lines show visit order, not roads or rail tracks. Dashed-border pins are approximate.</span></div><div id="map-status" class="map-status" role="status">Loading street map…</div><article class="detail hidden" id="detail"></article></section></main><div class="footer">Prepared from your screenshots and linked references · Shop hours/prices need reconfirmation · Map tiles require internet</div><section id="help-view" class="help-view" hidden aria-labelledby="help-title">
 <div class="help-top"><a href="#map" class="help-link" id="back-map">‹ Về bản đồ</a><div class="eyebrow">Sổ tay chuyến đi</div><h2 id="help-title">Hỗ trợ</h2><p>Thành Đô · Tây Lĩnh · Bangkok</p></div>
 <div id="help-nav" class="help-nav" aria-label="Các mục hỗ trợ">
@@ -91,7 +92,7 @@ body.help-open>nav,body.help-open>.tools,body.help-open>main,body.help-open>.mob
 <article><h4>Nhập cảnh & đi lại ở Bangkok</h4><p><b>Trung Quốc:</b> Chặng Việt Nam → Trung Quốc → Thái Lan phù hợp về cấu trúc tuyến quá cảnh, nhưng phải đáp ứng điều kiện hộ chiếu, vé đi tiếp và phạm vi được phép; quyết định cuối ở cửa khẩu. Tây Lĩnh nằm tại Đại Ấp, Thành Đô. <a class="link" href="https://en.nia.gov.cn/n147418/n147463/c183412/content.html?lang=en">Quy định NIA ↗</a> · <a class="link" href="https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply">Tờ khai nhập cảnh ↗</a></p><p><b>Thái Lan:</b> Khai <a class="link" href="https://tdac.immigration.go.th/arrival-card/">TDAC chính thức ↗</a> trước khi nhập cảnh, trong cửa sổ biểu mẫu cho phép. BKK → K.V.Mansion: xe thẳng tiện với vali; hoặc Airport Rail Link đến Phaya Thai rồi BTS Sukhumvit tới On Nut. Ngày 03/01 ưu tiên xe trực tiếp nếu có nhiều hành lý, kiểm tra giao thông trước giờ đi.</p></article>
 </div><details class="help-sources"><summary>Nguồn & mức xác nhận</summary><div id="sources"></div></details>
 </section>
-<section id="help-phrases" class="help-pane" hidden><h3>Tiếng Trung bỏ túi</h3><p>Lọc theo tình huống hoặc tìm bằng tiếng Trung, pinyin và tiếng Việt. Bấm <b>Chép</b> để dán câu tiếng Trung cho tài xế hoặc nhân viên.</p><div class="phrase-tools"><label>Tìm câu<input id="phrase-search" type="search" placeholder="Ví dụ: gửi hành lý"></label><label>Tình huống<select id="phrase-category"><option value="">Tất cả</option></select></label></div><p id="phrase-count" class="count" aria-live="polite"></p><div id="phrase-list" class="help-grid"></div><details class="help-sources"><summary>Từ vựng nhanh</summary><div id="word-list"></div></details></section>
+<section id="help-phrases" class="help-pane" hidden><h3>Tiếng Trung bỏ túi</h3><p>Chọn nhóm hoặc tìm bằng tiếng Việt (có dấu hay không dấu), pinyin hay chữ Hán. Bấm <b>Chép</b> để đưa câu tiếng Trung cho người đối diện.</p><div class="phrase-tools"><label>Tìm câu<input id="phrase-search" type="search" placeholder="Ví dụ: không cay, bao nhiêu tiền"></label></div><div id="phrase-category" class="phrase-categories" role="group" aria-label="Chọn danh mục câu giao tiếp"></div><p id="phrase-count" class="count" aria-live="polite"></p><div id="phrase-list"></div><details class="help-sources"><summary>Từ vựng nhanh</summary><div id="word-list"></div></details></section>
 <section id="help-backlog" class="help-pane" hidden><h3>Điểm dự phòng</h3><p>Năm điểm chưa có trong lịch chính. Dùng để <b>thay</b> một buổi hoặc một điểm, không cần ghép thêm vào ngày đã kín.</p><div id="backlog-list" class="help-grid"></div></section>
 <section id="help-costs" class="help-pane" hidden><h3>Chi phí cho 2 người</h3><p>Đối chiếu vé và xác nhận đặt phòng ngày 09/12/2026. <b>Đã trả</b> chỉ gồm khoản có chứng từ; tổng giá đặt chỗ có thể còn phải thanh toán. Giữ nguyên tiền tệ gốc, không cộng các loại tiền với nhau.</p><div class="help-grid cost-totals"><article><h4>Đã trả theo chứng từ</h4><div id="paid-totals"></div></article><article><h4>Tổng giá vé & phòng đã đặt</h4><div id="booked-totals"></div></article></div><div id="cost-table" class="table-scroll" role="region" aria-label="Bảng chi phí" tabindex="0"></div><p class="count">Chưa gồm xe, cáp treo, chi phí ăn uống hay vui chơi chưa mua. Giá tham khảo trên thẻ địa điểm thường tính theo người; không tính vào “đã trả”. Không hiển thị mã đặt chỗ, dữ liệu thẻ hoặc chứng từ riêng.</p></section>
 </section><script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script><script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.1/leaflet-maplibre-gl.js"></script><script>
@@ -1245,121 +1246,433 @@ const DATA={
   ],
   "phrases": [
     [
-      "Đi đường",
-      "地铁站怎么走？",
-      "Dìtiězhàn zěnme zǒu?",
-      "Đi đến ga metro thế nào?"
-    ],
-    [
-      "Đi đường",
-      "我在哪一站换乘？",
-      "Wǒ zài nǎ yí zhàn huànchéng?",
-      "Tôi đổi tuyến ở ga nào?"
-    ],
-    [
-      "Đi đường",
-      "请带我们去这个地址。",
-      "Qǐng dài wǒmen qù zhège dìzhǐ.",
-      "Làm ơn đưa chúng tôi đến địa chỉ này."
-    ],
-    [
-      "Đi đường",
-      "我们要去后山滑雪场游客中心，不去大飞水。",
-      "Wǒmen yào qù hòushān huáxuěchǎng yóukè zhōngxīn, bú qù Dàfēishuǐ.",
-      "Chúng tôi đến trung tâm đón khách cổng sau khu trượt tuyết, không đi Đại Phi Thủy."
-    ],
-    [
-      "Đi đường",
-      "可以在这里下车吗？",
-      "Kěyǐ zài zhèlǐ xià chē ma?",
-      "Cho tôi xuống xe ở đây được không?"
-    ],
-    [
-      "Khách sạn",
-      "你好，我们有预订。这是我们的护照。",
-      "Nǐ hǎo, wǒmen yǒu yùdìng. Zhè shì wǒmen de hùzhào.",
-      "Xin chào, chúng tôi có đặt phòng. Đây là hộ chiếu của chúng tôi."
-    ],
-    [
-      "Khách sạn",
-      "退房后可以寄存行李吗？",
-      "Tuìfáng hòu kěyǐ jìcún xíngli ma?",
-      "Sau khi trả phòng có gửi hành lý được không?"
-    ],
-    [
-      "Khách sạn",
-      "可以帮我们约明天早上八点的车吗？",
-      "Kěyǐ bāng wǒmen yuē míngtiān zǎoshang bā diǎn de chē ma?",
-      "Bạn đặt giúp chúng tôi xe lúc 8 giờ sáng mai được không?"
-    ],
-    [
-      "Khách sạn",
-      "请问，这笔费用已经扣款了吗？",
-      "Qǐngwèn, zhè bǐ fèiyòng yǐjīng kòukuǎn le ma?",
-      "Cho hỏi khoản này đã được trừ tiền chưa?"
-    ],
-    [
-      "Tây Lĩnh",
-      "请给我们两张鸳鸯池索道往返票。",
-      "Qǐng gěi wǒmen liǎng zhāng Yuānyāngchí suǒdào wǎngfǎn piào.",
-      "Cho chúng tôi hai vé khứ hồi cáp treo Uyên Ương Trì."
-    ],
-    [
-      "Tây Lĩnh",
-      "日月坪索道今天开放吗？",
-      "Rìyuèpíng suǒdào jīntiān kāifàng ma?",
-      "Hôm nay cáp treo Nhật Nguyệt Bình có mở không?"
-    ],
-    [
-      "Tây Lĩnh",
-      "最后一班下山索道是几点？",
-      "Zuìhòu yì bān xiàshān suǒdào shì jǐ diǎn?",
-      "Chuyến cáp treo xuống núi cuối lúc mấy giờ?"
-    ],
-    [
-      "Tây Lĩnh",
-      "回成都的车在哪里上车？",
-      "Huí Chéngdū de chē zài nǎlǐ shàngchē?",
-      "Xe về Thành Đô đón ở đâu?"
-    ],
-    [
-      "Tây Lĩnh",
-      "这里能寄存两个行李箱吗？",
-      "Zhèlǐ néng jìcún liǎng ge xínglixiāng ma?",
-      "Ở đây gửi được hai vali không?"
-    ],
-    [
-      "Ăn uống",
+      "Gọi món & hỏi tên món",
       "我们两位。",
       "Wǒmen liǎng wèi.",
       "Chúng tôi có hai người."
     ],
     [
-      "Ăn uống",
-      "请少放辣椒，不要放花椒。",
-      "Qǐng shǎo fàng làjiāo, bú yào fàng huājiāo.",
-      "Cho ít ớt và đừng cho hoa tiêu."
+      "Gọi món & hỏi tên món",
+      "可以看一下菜单吗？",
+      "Kěyǐ kàn yíxià càidān ma?",
+      "Cho mình xem thực đơn được không?"
     ],
     [
-      "Ăn uống",
-      "一共多少钱？可以扫码支付吗？",
-      "Yígòng duōshao qián? Kěyǐ sǎomǎ zhīfù ma?",
-      "Tổng bao nhiêu? Có thể quét mã thanh toán không?"
+      "Gọi món & hỏi tên món",
+      "这道菜叫什么名字？",
+      "Zhè dào cài jiào shénme míngzi?",
+      "Món này tên gì?"
     ],
     [
-      "Sân bay",
+      "Gọi món & hỏi tên món",
+      "这道菜怎么点？",
+      "Zhè dào cài zěnme diǎn?",
+      "Món này gọi thế nào?"
+    ],
+    [
+      "Gọi món & hỏi tên món",
+      "我想点这个。",
+      "Wǒ xiǎng diǎn zhège.",
+      "Mình muốn gọi món này."
+    ],
+    [
+      "Gọi món & hỏi tên món",
+      "这个来一份。",
+      "Zhège lái yí fèn.",
+      "Cho mình một phần món này."
+    ],
+    [
+      "Gọi món & hỏi tên món",
+      "你们有什么招牌菜？",
+      "Nǐmen yǒu shénme zhāopái cài?",
+      "Quán có món đặc trưng nào?"
+    ],
+    [
+      "Gọi món & hỏi tên món",
+      "这道菜里面有什么？",
+      "Zhè dào cài lǐmiàn yǒu shénme?",
+      "Món này có những nguyên liệu gì?"
+    ],
+    [
+      "Gọi món & hỏi tên món",
+      "有小份的吗？",
+      "Yǒu xiǎofèn de ma?",
+      "Có phần nhỏ không?"
+    ],
+    [
+      "Gọi món & hỏi tên món",
+      "一份够两个人吃吗？",
+      "Yí fèn gòu liǎng ge rén chī ma?",
+      "Một phần đủ cho hai người ăn không?"
+    ],
+    [
+      "Gọi món & hỏi tên món",
+      "请给我们两碗米饭。",
+      "Qǐng gěi wǒmen liǎng wǎn mǐfàn.",
+      "Cho mình hai chén cơm."
+    ],
+    [
+      "Gọi món & hỏi tên món",
+      "请给我们两杯温水。",
+      "Qǐng gěi wǒmen liǎng bēi wēnshuǐ.",
+      "Cho mình hai ly nước ấm."
+    ],
+    [
+      "Gọi món & hỏi tên món",
+      "麻烦打包，谢谢。",
+      "Máfan dǎbāo, xièxie.",
+      "Gói mang về giúp mình, cảm ơn."
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "这道菜辣吗？",
+      "Zhè dào cài là ma?",
+      "Món này có cay không?"
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "有不辣的菜吗？",
+      "Yǒu bú là de cài ma?",
+      "Có món nào không cay không?"
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "我们不吃辣，请不要放辣椒。",
+      "Wǒmen bù chī là, qǐng bú yào fàng làjiāo.",
+      "Mình không ăn cay, xin đừng cho ớt."
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "微辣就好。",
+      "Wēilà jiù hǎo.",
+      "Cay nhẹ thôi."
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "请少放辣椒。",
+      "Qǐng shǎo fàng làjiāo.",
+      "Cho ít ớt thôi."
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "辣椒可以另外放吗？",
+      "Làjiāo kěyǐ lìngwài fàng ma?",
+      "Cho ớt riêng được không?"
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "这道菜会麻吗？",
+      "Zhè dào cài huì má ma?",
+      "Món này ăn có tê lưỡi không?"
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "请不要放花椒。",
+      "Qǐng bú yào fàng huājiāo.",
+      "Đừng cho hoa tiêu nhé."
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "有没有清汤锅底？",
+      "Yǒu méiyǒu qīngtāng guōdǐ?",
+      "Có nước lẩu trong không?"
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "可以点鸳鸯锅吗？一边辣，一边不辣。",
+      "Kěyǐ diǎn yuānyāngguō ma? Yì biān là, yì biān bú là.",
+      "Gọi lẩu hai ngăn được không? Một bên cay, một bên không cay."
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "这道菜有花生吗？我对花生过敏。",
+      "Zhè dào cài yǒu huāshēng ma? Wǒ duì huāshēng guòmǐn.",
+      "Món này có đậu phộng không? Mình dị ứng đậu phộng."
+    ],
+    [
+      "Cay, tê & kiêng ăn",
+      "这道菜有猪肉或猪油吗？",
+      "Zhè dào cài yǒu zhūròu huò zhūyóu ma?",
+      "Món này có thịt heo hoặc mỡ heo không?"
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "这个多少钱？",
+      "Zhège duōshao qián?",
+      "Cái này bao nhiêu tiền?"
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "这道菜多少钱一份？",
+      "Zhè dào cài duōshao qián yí fèn?",
+      "Món này bao nhiêu tiền một phần?"
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "这个是按份还是按重量收费？",
+      "Zhège shì àn fèn háishi àn zhòngliàng shōufèi?",
+      "Món này tính tiền theo phần hay theo cân nặng?"
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "这是两个人的总价吗？",
+      "Zhè shì liǎng ge rén de zǒngjià ma?",
+      "Đây là tổng giá cho hai người phải không?"
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "请问一共多少钱？",
+      "Qǐngwèn yígòng duōshao qián?",
+      "Cho mình hỏi tổng cộng bao nhiêu tiền?"
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "麻烦买单。",
+      "Máfan mǎidān.",
+      "Cho mình thanh toán nhé."
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "可以用支付宝吗？",
+      "Kěyǐ yòng Zhīfùbǎo ma?",
+      "Dùng Alipay được không?"
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "是我扫你的码，还是你扫我的码？",
+      "Shì wǒ sǎo nǐ de mǎ, háishi nǐ sǎo wǒ de mǎ?",
+      "Mình quét mã của bạn hay bạn quét mã của mình?"
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "可以刷卡或者付现金吗？",
+      "Kěyǐ shuākǎ huòzhě fù xiànjīn ma?",
+      "Quẹt thẻ hoặc trả tiền mặt được không?"
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "可以分开付吗？",
+      "Kěyǐ fēnkāi fù ma?",
+      "Có thể trả riêng được không?"
+    ],
+    [
+      "Hỏi giá & thanh toán",
+      "可以给我一张小票吗？",
+      "Kěyǐ gěi wǒ yì zhāng xiǎopiào ma?",
+      "Cho mình xin biên lai được không?"
+    ],
+    [
+      "Hỏi đường & gọi xe",
+      "地铁站怎么走？",
+      "Dìtiězhàn zěnme zǒu?",
+      "Đi đến ga metro thế nào?"
+    ],
+    [
+      "Hỏi đường & gọi xe",
+      "我在哪一站换乘？",
+      "Wǒ zài nǎ yí zhàn huànchéng?",
+      "Tôi đổi tuyến ở ga nào?"
+    ],
+    [
+      "Hỏi đường & gọi xe",
+      "请带我们去这个地址。",
+      "Qǐng dài wǒmen qù zhège dìzhǐ.",
+      "Làm ơn đưa chúng tôi đến địa chỉ này."
+    ],
+    [
+      "Hỏi đường & gọi xe",
+      "我们要去后山滑雪场游客中心，不去大飞水。",
+      "Wǒmen yào qù hòushān huáxuěchǎng yóukè zhōngxīn, bú qù Dàfēishuǐ.",
+      "Chúng tôi đến trung tâm đón khách cổng sau khu trượt tuyết, không đi Đại Phi Thủy."
+    ],
+    [
+      "Hỏi đường & gọi xe",
+      "可以在这里下车吗？",
+      "Kěyǐ zài zhèlǐ xià chē ma?",
+      "Cho tôi xuống xe ở đây được không?"
+    ],
+    [
+      "Hỏi đường & gọi xe",
+      "请问哪个出口离这里最近？",
+      "Qǐngwèn nǎ ge chūkǒu lí zhèlǐ zuì jìn?",
+      "Cho hỏi lối ra nào gần chỗ này nhất?"
+    ],
+    [
+      "Hỏi đường & gọi xe",
+      "可以在地图上指给我看吗？",
+      "Kěyǐ zài dìtú shang zhǐ gěi wǒ kàn ma?",
+      "Bạn chỉ trên bản đồ cho mình xem được không?"
+    ],
+    [
+      "Hỏi đường & gọi xe",
+      "从这里到那里大概多久？",
+      "Cóng zhèlǐ dào nàlǐ dàgài duō jiǔ?",
+      "Từ đây tới đó mất khoảng bao lâu?"
+    ],
+    [
+      "Hỏi đường & gọi xe",
+      "请问上车点在哪里？",
+      "Qǐngwèn shàngchē diǎn zài nǎlǐ?",
+      "Cho hỏi điểm đón xe ở đâu?"
+    ],
+    [
+      "Hỏi đường & gọi xe",
+      "我们有两个行李箱，后备箱放得下吗？",
+      "Wǒmen yǒu liǎng ge xínglixiāng, hòubèixiāng fàng de xià ma?",
+      "Mình có hai vali, cốp xe để vừa không?"
+    ],
+    [
+      "Khách sạn & hành lý",
+      "你好，我们有预订。这是我们的护照。",
+      "Nǐ hǎo, wǒmen yǒu yùdìng. Zhè shì wǒmen de hùzhào.",
+      "Xin chào, chúng tôi có đặt phòng. Đây là hộ chiếu của chúng tôi."
+    ],
+    [
+      "Khách sạn & hành lý",
+      "退房后可以寄存行李吗？",
+      "Tuìfáng hòu kěyǐ jìcún xíngli ma?",
+      "Sau khi trả phòng có gửi hành lý được không?"
+    ],
+    [
+      "Khách sạn & hành lý",
+      "可以帮我们约明天早上八点的车吗？",
+      "Kěyǐ bāng wǒmen yuē míngtiān zǎoshang bā diǎn de chē ma?",
+      "Bạn đặt giúp chúng tôi xe lúc 8 giờ sáng mai được không?"
+    ],
+    [
+      "Khách sạn & hành lý",
+      "请问，这笔费用已经扣款了吗？",
+      "Qǐngwèn, zhè bǐ fèiyòng yǐjīng kòukuǎn le ma?",
+      "Cho hỏi khoản này đã được trừ tiền chưa?"
+    ],
+    [
+      "Khách sạn & hành lý",
+      "请问几点退房？",
+      "Qǐngwèn jǐ diǎn tuìfáng?",
+      "Cho hỏi mấy giờ trả phòng?"
+    ],
+    [
+      "Khách sạn & hành lý",
+      "房间有暖气吗？",
+      "Fángjiān yǒu nuǎnqì ma?",
+      "Phòng có hệ thống sưởi không?"
+    ],
+    [
+      "Khách sạn & hành lý",
+      "早餐包括在房费里吗？",
+      "Zǎocān bāokuò zài fángfèi lǐ ma?",
+      "Giá phòng có gồm bữa sáng không?"
+    ],
+    [
+      "Tây Lĩnh & cáp treo",
+      "请给我们两张鸳鸯池索道往返票。",
+      "Qǐng gěi wǒmen liǎng zhāng Yuānyāngchí suǒdào wǎngfǎn piào.",
+      "Cho chúng tôi hai vé khứ hồi cáp treo Uyên Ương Trì."
+    ],
+    [
+      "Tây Lĩnh & cáp treo",
+      "日月坪索道今天开放吗？",
+      "Rìyuèpíng suǒdào jīntiān kāifàng ma?",
+      "Hôm nay cáp treo Nhật Nguyệt Bình có mở không?"
+    ],
+    [
+      "Tây Lĩnh & cáp treo",
+      "最后一班下山索道是几点？",
+      "Zuìhòu yì bān xiàshān suǒdào shì jǐ diǎn?",
+      "Chuyến cáp treo xuống núi cuối lúc mấy giờ?"
+    ],
+    [
+      "Tây Lĩnh & cáp treo",
+      "回成都的车在哪里上车？",
+      "Huí Chéngdū de chē zài nǎlǐ shàngchē?",
+      "Xe về Thành Đô đón ở đâu?"
+    ],
+    [
+      "Tây Lĩnh & cáp treo",
+      "这里能寄存两个行李箱吗？",
+      "Zhèlǐ néng jìcún liǎng ge xínglixiāng ma?",
+      "Ở đây gửi được hai vali không?"
+    ],
+    [
+      "Tây Lĩnh & cáp treo",
+      "这张票包含景区摆渡车吗？",
+      "Zhè zhāng piào bāohán jǐngqū bǎidùchē ma?",
+      "Vé này có gồm xe trung chuyển trong khu không?"
+    ],
+    [
+      "Tây Lĩnh & cáp treo",
+      "今天可以滑雪吗？",
+      "Jīntiān kěyǐ huáxuě ma?",
+      "Hôm nay có trượt tuyết được không?"
+    ],
+    [
+      "Tây Lĩnh & cáp treo",
+      "今天哪里可以玩雪？",
+      "Jīntiān nǎlǐ kěyǐ wán xuě?",
+      "Hôm nay chơi tuyết được ở khu nào?"
+    ],
+    [
+      "Sân bay & quá cảnh",
       "请问，国际出发在几号航站楼？",
       "Qǐngwèn, guójì chūfā zài jǐ hào hángzhànlóu?",
       "Cho hỏi khu khởi hành quốc tế ở nhà ga số mấy?"
     ],
     [
-      "Sân bay",
+      "Sân bay & quá cảnh",
       "我们在中国过境，下一站是曼谷。",
       "Wǒmen zài Zhōngguó guòjìng, xià yí zhàn shì Màngǔ.",
       "Chúng tôi quá cảnh ở Trung Quốc, điểm tiếp theo là Bangkok."
     ],
     [
-      "Khẩn cấp",
+      "Sân bay & quá cảnh",
+      "这是我们去曼谷的机票。",
+      "Zhè shì wǒmen qù Màngǔ de jīpiào.",
+      "Đây là vé máy bay đi Bangkok của chúng tôi."
+    ],
+    [
+      "Sân bay & quá cảnh",
+      "请问值机柜台在哪里？",
+      "Qǐngwèn zhíjī guìtái zài nǎlǐ?",
+      "Cho hỏi quầy làm thủ tục ở đâu?"
+    ],
+    [
+      "Sân bay & quá cảnh",
+      "请问行李在哪个转盘取？",
+      "Qǐngwèn xíngli zài nǎ ge zhuànpán qǔ?",
+      "Cho hỏi lấy hành lý ở băng chuyền nào?"
+    ],
+    [
+      "Câu cơ bản & nhờ giúp",
+      "你好，谢谢！",
+      "Nǐ hǎo, xièxie!",
+      "Xin chào, cảm ơn!"
+    ],
+    [
+      "Câu cơ bản & nhờ giúp",
+      "不好意思，我听不懂。",
+      "Bù hǎoyìsi, wǒ tīng bu dǒng.",
+      "Xin lỗi, mình nghe không hiểu."
+    ],
+    [
+      "Câu cơ bản & nhờ giúp",
+      "可以说慢一点吗？",
+      "Kěyǐ shuō màn yìdiǎn ma?",
+      "Bạn nói chậm hơn một chút được không?"
+    ],
+    [
+      "Câu cơ bản & nhờ giúp",
+      "可以打字给我看吗？",
+      "Kěyǐ dǎzì gěi wǒ kàn ma?",
+      "Bạn gõ chữ cho mình xem được không?"
+    ],
+    [
+      "Câu cơ bản & nhờ giúp",
+      "洗手间在哪里？",
+      "Xǐshǒujiān zài nǎlǐ?",
+      "Nhà vệ sinh ở đâu?"
+    ],
+    [
+      "Câu cơ bản & nhờ giúp",
       "请帮我叫救护车。",
       "Qǐng bāng wǒ jiào jiùhùchē.",
       "Xin giúp tôi gọi xe cấp cứu."
@@ -1425,6 +1738,56 @@ const DATA={
       "末班车",
       "mòbānchē",
       "chuyến xe cuối"
+    ],
+    [
+      "菜单",
+      "càidān",
+      "thực đơn"
+    ],
+    [
+      "招牌菜",
+      "zhāopái cài",
+      "món đặc trưng"
+    ],
+    [
+      "一份",
+      "yí fèn",
+      "một phần"
+    ],
+    [
+      "不辣",
+      "bú là",
+      "không cay"
+    ],
+    [
+      "微辣",
+      "wēilà",
+      "cay nhẹ"
+    ],
+    [
+      "麻",
+      "má",
+      "vị tê"
+    ],
+    [
+      "花椒",
+      "huājiāo",
+      "hoa tiêu Tứ Xuyên"
+    ],
+    [
+      "辣椒",
+      "làjiāo",
+      "ớt"
+    ],
+    [
+      "买单",
+      "mǎidān",
+      "thanh toán ở quán"
+    ],
+    [
+      "打包",
+      "dǎbāo",
+      "gói mang về"
     ]
   ]
 };
@@ -1474,16 +1837,28 @@ function showHelpFromUrl(){
 }
 window.addEventListener('hashchange',showHelpFromUrl);
 document.getElementById('back-map').addEventListener('click',e=>{e.preventDefault();history.pushState(null,'',location.pathname+location.search);showHelpFromUrl();document.getElementById('help-link').focus()});
+
 const phraseQuery=document.getElementById('phrase-search'), phraseCategory=document.getElementById('phrase-category'), phraseList=document.getElementById('phrase-list');
-for(const group of new Set(DATA.phrases.map(p=>p[0]))){const o=document.createElement('option');o.value=group;o.textContent=group;phraseCategory.append(o)}
+const phraseGroups=[...new Set(DATA.phrases.map(p=>p[0]))];let activePhraseGroup='';
+for(const group of ['',...phraseGroups]){
+ const button=document.createElement('button');button.type='button';button.textContent=group||'Tất cả';button.dataset.group=group;
+ button.addEventListener('click',()=>{activePhraseGroup=group;renderPhrases()});phraseCategory.append(button);
+}
+function matchingPhrases(q,group){
+ const words=normalizeSearch(q).trim().split(/\s+/).filter(Boolean);
+ return DATA.phrases.filter(p=>{if(group&&group!==p[0])return false;const hay=normalizeSearch(p.join(' '));return words.every(w=>hay.includes(w))});
+}
 function renderPhrases(){
- const q=normalizeSearch(phraseQuery.value).trim(),group=phraseCategory.value;
- const hits=DATA.phrases.filter(p=>(!group||p[0]===group)&&normalizeSearch(p.join(' ')).includes(q));
- document.getElementById('phrase-count').textContent=hits.length+' câu';
- phraseList.innerHTML=hits.length?hits.map(([cat,zh,py,vi])=>`<article><div class="eyebrow">${esc(cat)}</div><div class="phrase-zh" lang="zh-Hans">${esc(zh)}</div><div class="pinyin">${esc(py)}</div><p>${esc(vi)}</p><button type="button" data-copy="${esc(zh)}" aria-label="Chép câu tiếng Trung">Chép</button></article>`).join(''):'<p>Không thấy câu phù hợp.</p>';
+ const hits=matchingPhrases(phraseQuery.value,activePhraseGroup);
+ phraseCategory.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.group===activePhraseGroup)));
+ document.getElementById('phrase-count').textContent=hits.length+' / '+DATA.phrases.length+' câu';
+ phraseList.innerHTML=hits.length?phraseGroups.map(group=>{
+  const entries=hits.filter(p=>p[0]===group);if(!entries.length)return '';
+  return `<section class="phrase-group"><h4>${esc(group)}</h4><div class="help-grid phrase-grid">${entries.map(([,zh,py,vi])=>`<article><p><b>${esc(vi)}</b></p><div class="phrase-zh" lang="zh-Hans">${esc(zh)}</div><div class="pinyin">${esc(py)}</div><button type="button" data-copy="${esc(zh)}" aria-label="${esc('Chép: '+vi)}">Chép</button></article>`).join('')}</div></section>`;
+ }).join(''):'<p>Không thấy câu phù hợp. Thử từ khóa ngắn hơn hoặc chọn Tất cả.</p>';
 }
 phraseList.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Đã chép';setTimeout(()=>b.textContent='Chép',1700)}catch{prompt('Chép câu này:',b.dataset.copy)}});
-phraseQuery.addEventListener('input',renderPhrases);phraseCategory.addEventListener('change',renderPhrases);renderPhrases();
+phraseQuery.addEventListener('input',renderPhrases);renderPhrases();
 document.getElementById('word-list').innerHTML='<table><thead><tr><th>Tiếng Trung</th><th>Pinyin</th><th>Tiếng Việt</th></tr></thead><tbody>'+DATA.words.map(w=>'<tr>'+w.map((t,i)=>'<td'+(i===0?' lang="zh-Hans"':'')+'>'+esc(t)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
 document.getElementById('backlog-list').innerHTML=DATA.backlog.map(([vi,en,zh,py,when,why,how,source])=>`<article><div class="eyebrow">${esc(when)}</div><h4>${esc(vi)}</h4><div>${esc(en)}</div><div class="zh" lang="zh-Hans">${esc(zh)}</div><div class="pinyin">${esc(py)}</div><p>${esc(why)}</p><p><b>Đi thế nào:</b> ${esc(how)}</p><a class="link" href="${esc(amap({zh,address:''}))}" target="_blank" rel="noopener">Tìm trên Amap ↗</a> · <a class="link" href="${esc(source)}" target="_blank" rel="noopener">Nguồn ↗</a></article>`).join('');
 const currencyLabel={USD:'USD',VND:'₫',CNY:'CNY',THB:'THB'};
