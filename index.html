@@ -78,7 +78,7 @@
 body.help-open>nav,body.help-open>.tools,body.help-open>main,body.help-open>.mobile-view-toggle,body.help-open>.footer{display:none!important}
 @media(max-width:650px){.tools:not(.filters-open)>#help-link{display:inline-flex;margin-left:auto;min-height:34px;font-size:12px}.tools.filters-open>#help-link{grid-column:1/-1}.help-view{padding:9px 12px 38px}.help-top{padding:9px 0 4px}.help-top h2{font-size:27px}.help-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:8px 0 15px}.help-grid{grid-template-columns:minmax(0,1fr)}.help-pane h3{font-size:24px}.help-pane .table-scroll table{min-width:580px}body.help-open{overflow-y:auto;height:auto;min-height:100dvh}.phrase-tools input,.phrase-tools select{font-size:16px}.help-view button{min-height:42px}}
 .phrase-categories{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.phrase-categories button{border-radius:999px;font-size:13px;padding:7px 11px}.phrase-categories button[aria-pressed="true"]{background:var(--green);color:white;border-color:var(--green)}.phrase-categories button:focus-visible{outline:2px solid var(--green);outline-offset:2px}.phrase-group{margin:14px 0 22px}.phrase-group h4{font-size:16px;margin:0 0 7px}.phrase-grid article{display:grid;align-content:start;justify-items:start}.phrase-grid article p{margin:0 0 5px}.phrase-grid article .pinyin{margin:3px 0 8px}.phrase-grid article button{margin-top:3px}.phrase-grid .phrase-zh{margin-top:3px}
-</style></head><body><header><div class="eyebrow">A winter journey · 2 travellers</div><div class="top"><div><h1>Chengdu & Xiling Snow Mountain</h1><div class="summary">Bản đồ Thành Đô · 24/12–01/01 · Chặng Bangkok đến 03/01 trong Hỗ trợ</div></div><div class="badge">34 map pins · 9 days</div></div></header><nav id="days" aria-label="Select day"></nav><div class="tools"><button id="mobile-filters" type="button" aria-expanded="false" aria-controls="search">☷ Filters & actions</button><button id="all">All places</button><input id="search" placeholder="Tìm tên Việt / English / 中文…" aria-label="Search places"><select id="category" aria-label="Category"><option value="">Every category</option></select><button id="fit">Fit route</button><a id="help-link" class="help-link" href="#help">Hỗ trợ</a><small>China local time · Suggested times, not reservations</small></div><button id="mobile-toggle" class="mobile-view-toggle" type="button" aria-controls="timeline" aria-pressed="false">View itinerary</button><main><aside id="timeline"></aside><section class="mapwrap"><div id="map" aria-label="Interactive trip map"></div><div class="mapnote"><span><b class="routekey">– –</b> Lines show visit order, not roads or rail tracks. Dashed-border pins are approximate.</span></div><div id="map-status" class="map-status" role="status">Loading street map…</div><article class="detail hidden" id="detail"></article></section></main><div class="footer">Prepared from your screenshots and linked references · Shop hours/prices need reconfirmation · Map tiles require internet</div><section id="help-view" class="help-view" hidden aria-labelledby="help-title">
+</style></head><body><header><div class="eyebrow">A winter journey · 2 travellers</div><div class="top"><div><h1>Chengdu & Xiling Snow Mountain</h1><div class="summary">Bản đồ Thành Đô · 24/12–01/01 · Chặng Bangkok đến 03/01 trong Hỗ trợ</div></div><div class="badge">38 map pins · 9 days</div></div></header><nav id="days" aria-label="Select day"></nav><div class="tools"><button id="mobile-filters" type="button" aria-expanded="false" aria-controls="search">☷ Filters & actions</button><button id="all">All places</button><input id="search" placeholder="Tìm tên Việt / English / 中文…" aria-label="Search places"><select id="category" aria-label="Category"><option value="">Every category</option></select><button id="fit">Fit route</button><a id="help-link" class="help-link" href="#help">Hỗ trợ</a><small>China local time · Suggested times, not reservations</small></div><button id="mobile-toggle" class="mobile-view-toggle" type="button" aria-controls="timeline" aria-pressed="false">View itinerary</button><main><aside id="timeline"></aside><section class="mapwrap"><div id="map" aria-label="Interactive trip map"></div><div class="mapnote"><span><b class="routekey">– –</b> Lines show visit order, not roads or rail tracks. Dashed-border pins are approximate.</span></div><div id="map-status" class="map-status" role="status">Loading street map…</div><article class="detail hidden" id="detail"></article></section></main><div class="footer">Prepared from your screenshots and linked references · Shop hours/prices need reconfirmation · Map tiles require internet</div><section id="help-view" class="help-view" hidden aria-labelledby="help-title">
 <div class="help-top"><a href="#map" class="help-link" id="back-map">‹ Về bản đồ</a><div class="eyebrow">Sổ tay chuyến đi</div><h2 id="help-title">Hỗ trợ</h2><p>Thành Đô · Tây Lĩnh · Bangkok</p></div>
 <div id="help-nav" class="help-nav" aria-label="Các mục hỗ trợ">
 <a href="#help/notes" data-help="notes">Lưu ý đặt chỗ</a><a href="#help/phrases" data-help="phrases">Tiếng Trung</a><a href="#help/backlog" data-help="backlog">Điểm dự phòng</a><a href="#help/costs" data-help="costs">Chi phí</a>
@@ -93,7 +93,7 @@ body.help-open>nav,body.help-open>.tools,body.help-open>main,body.help-open>.mob
 </div><details class="help-sources"><summary>Nguồn & mức xác nhận</summary><div id="sources"></div></details>
 </section>
 <section id="help-phrases" class="help-pane" hidden><h3>Tiếng Trung bỏ túi</h3><p>Chọn nhóm hoặc tìm bằng tiếng Việt (có dấu hay không dấu), pinyin hay chữ Hán. Bấm <b>Chép</b> để đưa câu tiếng Trung cho người đối diện.</p><div class="phrase-tools"><label>Tìm câu<input id="phrase-search" type="search" placeholder="Ví dụ: không cay, bao nhiêu tiền"></label></div><div id="phrase-category" class="phrase-categories" role="group" aria-label="Chọn danh mục câu giao tiếp"></div><p id="phrase-count" class="count" aria-live="polite"></p><div id="phrase-list"></div><details class="help-sources"><summary>Từ vựng nhanh</summary><div id="word-list"></div></details></section>
-<section id="help-backlog" class="help-pane" hidden><h3>Điểm dự phòng</h3><p>Năm điểm chưa có trong lịch chính. Dùng để <b>thay</b> một buổi hoặc một điểm, không cần ghép thêm vào ngày đã kín.</p><div id="backlog-list" class="help-grid"></div></section>
+<section id="help-backlog" class="help-pane" hidden><h3>Điểm dự phòng</h3><p>Năm điểm chưa có trong lịch chính. Dùng để <b>thay</b> một buổi hoặc một điểm, không cần ghép thêm vào ngày đã kín.</p><div id="backlog-list" class="help-grid"></div><h3 class="listheading" id="food-backlog-heading">Ăn uống dự phòng</h3><p>Quán đã lưu, không phải điểm dừng bắt buộc. Chọn quán tiện tuyến và đối chiếu giờ, địa chỉ trước khi đi.</p><div id="food-backlog" class="help-grid" aria-labelledby="food-backlog-heading"></div></section>
 <section id="help-costs" class="help-pane" hidden><h3>Chi phí cho 2 người</h3><p>Đối chiếu vé và xác nhận đặt phòng ngày 09/12/2026. <b>Đã trả</b> chỉ gồm khoản có chứng từ; tổng giá đặt chỗ có thể còn phải thanh toán. Giữ nguyên tiền tệ gốc, không cộng các loại tiền với nhau.</p><div class="help-grid cost-totals"><article><h4>Đã trả theo chứng từ</h4><div id="paid-totals"></div></article><article><h4>Tổng giá vé & phòng đã đặt</h4><div id="booked-totals"></div></article></div><div id="cost-table" class="table-scroll" role="region" aria-label="Bảng chi phí" tabindex="0"></div><p class="count">Chưa gồm xe, cáp treo, chi phí ăn uống hay vui chơi chưa mua. Giá tham khảo trên thẻ địa điểm thường tính theo người; không tính vào “đã trả”. Không hiển thị mã đặt chỗ, dữ liệu thẻ hoặc chứng từ riêng.</p></section>
 </section><script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script><script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.1/leaflet-maplibre-gl.js"></script><script>
 const DATA={
@@ -513,7 +513,7 @@ const DATA={
       "cost": "Shopping purchases extra",
       "duration": "60–90 min; CPI area up to 2 hours",
       "transport": "Metro 1 hướng Science City / Thành phố Khoa học (科学城) đến Hongshi Park / Công viên Hồng Thạch (红石公园), rồi taxi ngắn theo pin CPI岛W12A. Không chọn nhánh 五根松.",
-      "note": "Broad CPI area pin. A separate southern excursion, not a central-city walk.",
+      "note": "Lựa chọn thay buổi Quế Khê ngày 25 nếu thích khu CPI và nhà trên cây. Không ghép cả hai.",
       "precise": false,
       "vi": "jajainthemoment · Nhà trên cây Thành Đô"
     },
@@ -721,6 +721,83 @@ const DATA={
       "history": "Muxue mở năm 2025, ở khu dân cư Sa Bình (Shaping Community / 沙坪社区) dưới chân núi chứ không nằm trên khu trượt tuyết.",
       "nearby": "Conglin Street / phố Tùng Lâm (丛林街), dạo ven suối và ăn tối trong thị trấn. Có thể ghé Xiaofeishui Waterfall / thác Tiểu Phi Thủy (小飞水瀑布) nếu đường tiếp cận mở và không trơn; thác xuất hiện trở lại sau khi các trạm thủy điện nhỏ được tháo dỡ.",
       "source": "https://www.trip.com/hotels/dayi-hotel-detail-130332304/muxue-homestay/"
+    },
+    {
+      "id": "wangjiang",
+      "en": "Wangjianglou Park",
+      "vi": "Công viên Vọng Giang Lâu",
+      "zh": "望江楼公园",
+      "py": "Wàngjiānglóu Gōngyuán",
+      "cat": "Culture",
+      "lat": 30.63201,
+      "lon": 104.08943,
+      "address": "成都市武侯区望江路30号",
+      "precise": false,
+      "hours": "Kiểm tra giờ mở của khu di tích trước khi đi.",
+      "cost": "Vườn công cộng và khu di tích có quy định vé riêng.",
+      "duration": "1½–2 giờ",
+      "transport": "Đi DiDi tới cổng bắc (望江楼公园北门) cho gọn. Hoặc metro 6/13 tới Sanguantang / Tam Quan Đường (三官堂), rồi theo Amap tới cổng qua phía bên kia sông.",
+      "history": "Vọng Giang Lâu, còn gọi là gác Sùng Lệ, xây năm 1889 dưới thời Thanh. Khu di tích tưởng niệm nữ thi sĩ Tiết Đào thời Đường.",
+      "nearby": "Rặng tre, bờ sông Cẩm Giang và khu tưởng niệm Tiết Đào (薛涛纪念馆).",
+      "source": "https://www.wangjianglou.com/build/201804/181.html"
+    },
+    {
+      "id": "guixi",
+      "en": "Guixi Ecological Park",
+      "vi": "Công viên sinh thái Quế Khê",
+      "zh": "桂溪生态公园（东区）",
+      "py": "Guìxī Shēngtài Gōngyuán",
+      "cat": "Nature",
+      "lat": 30.56579,
+      "lon": 104.07131,
+      "address": "成都市高新区世纪城东路9号",
+      "precise": false,
+      "hours": "Ưu tiên ban ngày.",
+      "cost": "Không tính khi lập ngân sách; dịch vụ riêng có thể thu phí.",
+      "duration": "1–1½ giờ",
+      "transport": "Từ Vọng Giang Lâu, DiDi thẳng tới khu đông. Nếu đi metro, chọn Line 1 đến Century City / Thế Kỷ Thành (世纪城), rồi đi bộ theo cổng trên Amap.",
+      "history": "Một trong những điểm đầu tiên của dự án đường xanh Cẩm Thành. Công viên dùng hồ, đất ngập nước và mặt đường thấm nước để giữ và tái sử dụng nước mưa.",
+      "nearby": "Đường dạo ven hồ và không gian rộng để chụp ảnh. Chiều có thể đi tiếp tới tháp đôi khu Tài chính.",
+      "source": "https://www.tianfugreenroad.com/project-view.aspx?id=23&t=6",
+      "mapUrl": "https://ditu.amap.com/place/B0FFIN31UU"
+    },
+    {
+      "id": "wenshu",
+      "en": "Wenshu Monastery",
+      "vi": "Văn Thù Viện",
+      "zh": "文殊院",
+      "py": "Wénshū Yuàn",
+      "cat": "Culture",
+      "lat": 30.67777,
+      "lon": 104.07021,
+      "address": "成都市青羊区文殊院街66号",
+      "precise": false,
+      "hours": "Tham quan buổi sáng; kiểm tra giờ mở theo ngày.",
+      "cost": "Kiểm tra quy định hiện tại tại cổng.",
+      "duration": "1½–2 giờ",
+      "transport": "Metro 1 tới Wenshu Monastery / Văn Thù Viện (文殊院), rồi đi bộ. Từ Moon Crescent có thể đi DiDi thẳng.",
+      "history": "Ngôi chùa Phật giáo lâu đời của Thành Đô; các khối kiến trúc hiện nay mang phong cách thời Thanh.",
+      "nearby": "Phố Văn Thù (文殊坊), sân chùa và quán trà, hợp đi chậm vào buổi sáng.",
+      "source": "https://file.gochengdu.cn/file/20230418/72d8a7cf129f5d5027a132a6c7af3d93.pdf#page=13"
+    },
+    {
+      "id": "people-park",
+      "en": "People’s Park",
+      "vi": "Công viên Nhân Dân",
+      "zh": "人民公园",
+      "py": "Rénmín Gōngyuán",
+      "cat": "Nature",
+      "lat": 30.6595,
+      "lon": 104.0549,
+      "address": "成都市青羊区人民公园",
+      "precise": false,
+      "hours": "Ưu tiên ban ngày; giờ quán trà có thể khác.",
+      "cost": "Công viên và chi phí uống trà tính riêng.",
+      "duration": "1½–2 giờ",
+      "transport": "Metro 2 tới People’s Park / Công viên Nhân Dân (人民公园), hoặc DiDi từ Văn Thù Viện. Từ công viên đi bộ tới Hẻm Khoan Trách.",
+      "history": "Công viên mở năm 1911 với tên Thiếu Thành, đổi tên thành Công viên Nhân Dân năm 1950.",
+      "nearby": "Heming Teahouse / Trà xã Hạc Minh (鹤鸣茶社), hồ và lối đi bộ. Uống trà nếu còn chỗ; không cần chờ nếu đông.",
+      "source": "https://sc.people.com.cn/n2/2021/0719/c345167-34826540.html"
     }
   ],
   "days": [
@@ -755,49 +832,30 @@ const DATA={
     },
     {
       "id": "25",
-      "label": "25 Dec · South",
-      "subtitle": "Yulin cafés → CPI → evening towers",
+      "label": "25 Dec · Vọng Giang & phía nam",
+      "subtitle": "Vọng Giang Lâu → Quế Khê → tháp đôi khu Tài chính",
       "stops": [
         {
-          "time": "09:00",
-          "id": "oneplate",
-          "what": "Breakfast; keep this short if you prefer more time at CPI.",
-          "leg": "Metro 1 south to 桐梓林, then local walk."
+          "time": "09:30–11:30",
+          "id": "wangjiang",
+          "what": "Dạo rặng tre, nhìn gác bên sông và ghé khu tưởng niệm Tiết Đào nếu mở.",
+          "leg": "Từ Hoa Quả Sơn đi DiDi tới cổng bắc, hoặc metro 6/13 tới Tam Quan Đường rồi đi bộ tới cổng."
         },
         {
-          "time": "10:30",
-          "id": "yard",
-          "what": "Courtyard coffee. Skip if one café is enough.",
-          "leg": "Short taxi about 10–20 min; verify the lane entrance."
+          "time": "14:00–15:30",
+          "id": "guixi",
+          "what": "Sau bữa trưa tự chọn, đi dạo công viên Quế Khê, chụp ảnh ven hồ. Không cần ghé thêm quán riêng.",
+          "leg": "Từ Vọng Giang Lâu, đi DiDi tới khu đông; metro 1 ga Thế Kỷ Thành là phương án thay thế."
         },
         {
-          "time": "12:00",
-          "id": "shentang",
-          "what": "Sweet-water noodles before the 15:00 closing time.",
-          "leg": "Taxi about 15–25 min; lunch queue buffer included."
-        },
-        {
-          "time": "14:30",
-          "id": "jaja",
-          "what": "Explore the tree-house shop and CPI area.",
-          "leg": "Metro 1 hướng 科学城 tới Hongshi Park / Công viên Hồng Thạch (红石公园), rồi taxi; dự trù 75–100 phút cả chặng."
-        },
-        {
-          "time": "17:30",
-          "id": "haitang",
-          "what": "Early dinner at the exact Poly Shiguangli branch.",
-          "leg": "Taxi or Metro 1 north plus taxi; allow 45–70 min from CPI."
-        },
-        {
-          "time": "19:00",
+          "time": "17:30–19:00",
           "id": "towers",
-          "what": "Exterior views after dark, then return to the hotel.",
-          "leg": "Short taxi roughly 20–35 min; return by Metro 1 north."
+          "what": "Dạo đại lộ Giao Tử và ngắm Tháp đôi khi trời tối. Không mặc định có show đèn.",
+          "leg": "Từ Quế Khê đi DiDi ngắn hoặc metro 1 đến Financial City / Khu Tài chính (金融城). Về trung tâm bằng metro 1."
         }
       ],
       "optional": [
-        "tea",
-        "qiao"
+        "jaja"
       ]
     },
     {
@@ -808,23 +866,17 @@ const DATA={
         {
           "time": "09:30",
           "id": "luodai",
-          "what": "Explore the town and have lunch. Leave around 12:30.",
+          "what": "Dành trọn buổi sáng và ăn trưa ở Lạc Đới. Ưu tiên hội quán và bảo tàng Khách Gia; có thể ở đến 13:30–14:00 nếu thích.",
           "leg": "Từ trung tâm: Metro 1 → Luomashi / La Mã Thị (骡马市) → Metro 4 tới Xihe / Tây Hà (西河) → taxi; dự trù 90–120 phút."
         },
         {
-          "time": "14:30",
-          "id": "taro",
-          "what": "Dessert break if the return trip runs on time.",
-          "leg": "Taxi to 西河 → Metro 4 toward 玉双路 → short taxi; allow 90–120 min from Luodai."
-        },
-        {
-          "time": "15:45",
+          "time": "Khoảng 15:30–16:00",
           "id": "wall",
-          "what": "Explore the cultural district and find the Chengdu Wall.",
-          "leg": "Từ Yushuang Road / đường Ngọc Song (玉双路): Metro 4 đến Shuangqiao Road / đường Song Kiều (双桥路), đổi Metro 8 đến Đông Giao Ký Ức; taxi cũng được."
+          "what": "Dạo Đông Giao Ký Ức, xem nhà xưởng và bức tường Thành Đô. Không cần dừng ở quán chè giữa đường.",
+          "leg": "Taxi về ga Tây Hà (西河) → metro 4 tới Song Kiều (双桥路) → đổi metro 8 tới Đông Giao Ký Ức (东郊记忆). Có thể đi DiDi thẳng nếu muốn bớt đổi xe."
         },
         {
-          "time": "18:30",
+          "time": "Buổi tối · nếu đã đặt",
           "id": "banquet",
           "what": "Optional immersive dinner show, only with confirmed booking. Otherwise eat in the district.",
           "leg": "Walk within Dongjiao Memory; allow time to find the correct building."
@@ -904,20 +956,26 @@ const DATA={
     },
     {
       "id": "29",
-      "label": "29 Dec · Chengdu",
-      "subtitle": "Ở sẵn Moon Crescent → ngày linh hoạt → dạo Hẻm Khoan Trách",
+      "label": "29 Dec · Thành Đô chậm",
+      "subtitle": "Từ Moon Crescent → Văn Thù Viện → Công viên Nhân Dân → Hẻm Khoan Trách",
       "stops": [
         {
-          "time": "Buổi chiều",
-          "id": "h3",
-          "what": "Nghỉ tại Moon Crescent. Hôm nay không cần đổi khách sạn.",
-          "leg": ""
+          "time": "10:00–12:00",
+          "id": "wenshu",
+          "what": "Dạo Văn Thù Viện và Phố Văn Thù. Ăn trưa quanh đây, không cần đổi khách sạn.",
+          "leg": "Đã nhận phòng Moon Crescent tối 28/12. Sáng đi DiDi thẳng hoặc metro 1 tới ga Văn Thù Viện (文殊院)."
         },
         {
-          "time": "Evening",
+          "time": "14:00–16:00",
+          "id": "people-park",
+          "what": "Dạo hồ, nghỉ chân hoặc ngồi trà ở Hạc Minh nếu có chỗ.",
+          "leg": "Từ Văn Thù Viện đi DiDi ngắn, hoặc metro 1 tới Quảng trường Thiên Phủ (天府广场), đổi metro 2 tới Công viên Nhân Dân (人民公园)."
+        },
+        {
+          "time": "16:30–18:30",
           "id": "kuanzhai",
-          "what": "Flexible dinner and a stroll.",
-          "leg": "Taxi about 15–25 min from the hotel area."
+          "what": "Đi bộ qua Hẻm Khoan, Hẻm Trách và Hẻm Giếng lúc lên đèn. Ăn tối tùy hứng rồi về Moon Crescent.",
+          "leg": "Đi bộ từ Công viên Nhân Dân; xem lối ra gần Hẻm Khoan Trách trên Amap."
         }
       ],
       "optional": [
@@ -1132,6 +1190,26 @@ const DATA={
       "Airport Rail Link · Thái Lan",
       "Suvarnabhumi nối BTS tại Phaya Thai.",
       "https://thailand.go.th/public/visit-thailand-detail/001_01_107-2"
+    ],
+    [
+      "Vọng Giang Lâu · trang chính thức",
+      "Gác Sùng Lệ và lịch sử khu di tích.",
+      "https://www.wangjianglou.com/build/201804/181.html"
+    ],
+    [
+      "Quế Khê · đơn vị vận hành đường xanh",
+      "Địa chỉ khu đông và thiết kế sinh thái.",
+      "https://www.tianfugreenroad.com/project-view.aspx?id=23&t=6"
+    ],
+    [
+      "GoChengdu · Văn Thù Viện",
+      "Giới thiệu kiến trúc và lịch sử chùa.",
+      "https://file.gochengdu.cn/file/20230418/72d8a7cf129f5d5027a132a6c7af3d93.pdf#page=13"
+    ],
+    [
+      "Công viên Nhân Dân · chuyên đề lịch sử",
+      "Mốc mở cửa và đổi tên.",
+      "https://sc.people.com.cn/n2/2021/0719/c345167-34826540.html"
     ]
   ],
   "backlog": [
@@ -1789,6 +1867,43 @@ const DATA={
       "dǎbāo",
       "gói mang về"
     ]
+  ],
+  "foodBacklog": [
+    [
+      "oneplate",
+      "25/12 · bữa sáng",
+      "Ăn sáng nếu ở gần đường Hàng Không."
+    ],
+    [
+      "yard",
+      "25/12 · cà phê",
+      "Ghé nếu muốn nghỉ chân ở khu Ngọc Lâm, không cần đi riêng."
+    ],
+    [
+      "shentang",
+      "25/12 · bữa trưa",
+      "Mì nước ngọt, ưu tiên khung trưa; kiểm tra giờ đóng cửa."
+    ],
+    [
+      "haitang",
+      "25/12 · bữa tối",
+      "Chỉ ghé nếu tiện đường ở khu phía nam; đối chiếu đúng chi nhánh."
+    ],
+    [
+      "tea",
+      "25/12 · quán trà",
+      "Lựa chọn nếu muốn thay một khoảng nghỉ bằng uống trà."
+    ],
+    [
+      "qiao",
+      "25/12 · quán ăn ngoài tuyến",
+      "Chi nhánh Đông Thăng khá xa tuyến chính; không vòng sang chỉ vì một bữa ăn."
+    ],
+    [
+      "taro",
+      "26/12 · món ngọt",
+      "Đã bỏ khỏi lịch Lạc Đới. Có thể ghé dịp khác nếu đi ngang khu Ngọc Song."
+    ]
   ]
 };
 const byId=Object.fromEntries(DATA.places.map(p=>[p.id,p]));let day=DATA.days.some(d=>d.id===new URLSearchParams(location.search).get('day'))?new URLSearchParams(location.search).get('day'):'24',showAll=false,map=null,markers={},layer=null,selected=null;
@@ -1861,6 +1976,7 @@ phraseList.addEventListener('click',async e=>{const b=e.target.closest('[data-co
 phraseQuery.addEventListener('input',renderPhrases);renderPhrases();
 document.getElementById('word-list').innerHTML='<table><thead><tr><th>Tiếng Trung</th><th>Pinyin</th><th>Tiếng Việt</th></tr></thead><tbody>'+DATA.words.map(w=>'<tr>'+w.map((t,i)=>'<td'+(i===0?' lang="zh-Hans"':'')+'>'+esc(t)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
 document.getElementById('backlog-list').innerHTML=DATA.backlog.map(([vi,en,zh,py,when,why,how,source])=>`<article><div class="eyebrow">${esc(when)}</div><h4>${esc(vi)}</h4><div>${esc(en)}</div><div class="zh" lang="zh-Hans">${esc(zh)}</div><div class="pinyin">${esc(py)}</div><p>${esc(why)}</p><p><b>Đi thế nào:</b> ${esc(how)}</p><a class="link" href="${esc(amap({zh,address:''}))}" target="_blank" rel="noopener">Tìm trên Amap ↗</a> · <a class="link" href="${esc(source)}" target="_blank" rel="noopener">Nguồn ↗</a></article>`).join('');
+document.getElementById('food-backlog').innerHTML=DATA.foodBacklog.map(([id,when,why])=>{const p=byId[id];return `<article><div class="eyebrow">${esc(when)}</div><h4>${esc(p.vi)}</h4><div>${esc(p.en)}</div><div class="zh" lang="zh-Hans">${esc(p.zh)}</div><div class="pinyin">${esc(p.py)}</div><p>${esc(why)}</p><a class="link" href="${esc(amap(p))}" target="_blank" rel="noopener">Tìm trên Amap ↗</a></article>`;}).join('');
 const currencyLabel={USD:'USD',VND:'₫',CNY:'CNY',THB:'THB'};
 function money(n,c){return n===null?'—':new Intl.NumberFormat('vi-VN',{minimumFractionDigits:c==='VND'?0:2,maximumFractionDigits:c==='VND'?0:2}).format(n)+' '+currencyLabel[c];}
 function sumCosts(onlyPaid){const result={};for(const [, ,total,cur,paid] of DATA.costs){const amount=onlyPaid?paid:total;if(amount===null||(onlyPaid&&amount===0))continue;result[cur]=(result[cur]||0)+amount}return result;}
